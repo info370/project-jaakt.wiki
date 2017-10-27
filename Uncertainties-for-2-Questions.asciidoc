@@ -2,10 +2,10 @@ Question 1: What should you name your dog?
 (We changed our question from the previous homework from baby names to dog names)
 
 Uncertainties:
-1) People care about how popular their dog's name is
-2) Popular dog names vary for different cultures/regions/cities
-3) People prefer names that are easy to call
-4) The size of the dog breed affects appropriate names for it
-5) People like dog names that can can have cute nicknames (or are already pretty short)
+1) People care about how popular their dog's name is. 
+2) Popular dog names vary for different cultures/regions/cities. 
+3) People prefer names that are easy to call. 
+4) The size of the dog breed affects appropriate names for it. 
+5) People like dog names that can can have cute nicknames (or are already pretty short). 
 
 Question 2: 
