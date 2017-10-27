@@ -1,7 +1,17 @@
 # Dog Names
-For our pilot study we will be analyzing 2015 dog name data for NYC. NYC is a large city, and will give us some insight on dog name lengths, variation across breeds, and overall dog name popularity. Of course, since this data is just for NYC it doesn't represent all dog names, but will definitely help us understand whether some of our assumptions carry significance. This information will inform us of what factors to focus on in our final study. For example, if we find that breed has a significant affect on name popularity for a dog, or the length of a name has a big affect on its popularity, we will have a better idea of what names are best for different dogs.
+For our pilot study we will be analyzing 2015 dog name data for NYC. NYC is a large city split into boroughs, and will give us some insight on dog name lengths, variation across breeds, and overall dog name popularity. Of course, since this data is just for NYC it doesn't represent all dog names, it will still help us determine whether some of our assumptions carry significance. This information will inform us of what factors to focus on in our final study. For example, if we find that breed has a significant effect on name popularity for a dog, or the length of a name has an effect on its popularity, we will have a better idea of how to inform people deciding what to name their dog.
 
-We will download data from https://github.com/Kaz-A/dog_names/ which uses 2015 NYC Department of Health data. This csv with AnimalName, AnimalGender, AgeAsOf2015, BreedName, and Borough columns. We will conduct R analysis of the data, to find how popular names vary with breed and gender. We will also look at general name popularity trends. 
+We are using data from https://github.com/Kaz-A/dog_names/ which came from the NYC Department of Health results in 2015. The file `dogNames.csv` contains 111,650 entries with the following columns: `AnimalName`, `AnimalGender`, `AgeAsOf2015`, `BreedName`, and `Borough`.
+
+The dataset isn't perfect for our needs and needs to be cleaned before we can perform an R analysis on it. We used Trifacta Wrangler to identify missing and invalid values. The cleaning process went as follows:
+
+1. We removed all entries where `AnimalName == 'NAME NOT PROVIDED'` and where `AnimalName == 'UNKNOWN'`, since our focus is on exploring trends in names.
+2. We removed all entries where `AnimalGender == 'NULL'` and `AnimalGender` is missing entirely, because we may want to explore questions related to gender. There are only 8 entries like this, so removing them does not affect our analysis significantly.
+3. We removed all entries where `AgeAsOf2015 == 'NULL'`, because we may want to explore questions related to age as well. There is only one entry like this.
+
+The cleaned dataset resulted in 106,373 entries.
+
+We will conduct R analysis of the data, to find how popular names vary with breed and gender. We will also look at general name popularity trends. 
 
 
 # Music
