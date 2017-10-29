@@ -17,4 +17,4 @@ Uncertainties/Assumptions:
 1. People's prior music preference/taste is an indication of their future music preference/taste. 
 2. If someone likes a song in a certain genre, they will like other songs within that genre.
 3. If someone likes a song with certain lyrics, they will like other songs with similar lyrics.
-4. Lyrical similarity can be defined as songs that have common words/themes.
+4. Lyrical similarity can be defined as songs that have common words.
