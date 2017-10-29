@@ -20,12 +20,12 @@ For our pilot study we will be analyzing the Top 100 Songs from 1940-2016. We wi
 
 We are using data from http://billboardtop100of.com. This includes a comprehensive list of a year's Top 100 Songs according to Billboard Magazine. Combined with data from Lyrics Wikia, for the lyrics of the songs.
 
+We will use Python to do our data analysis and build the visualizations. 
+
 Assumptions made about the data:
 - All songs have lyrics.
 - Song names and artist’s names are accurate and formatted properly.
 - The songs we look at represent the year as a whole.
-
-We will use Python to do our data analysis and build the visualizations. 
 
 Irregularities found while testing:
 - Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
