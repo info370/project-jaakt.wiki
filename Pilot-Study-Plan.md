@@ -20,4 +20,4 @@ For our pilot study we will be analyzing Billboard's Top 100 Songs from 1940-201
 
 We are using data from http://billboardtop100of.com. This includes a comprehensive list of a year's Top 100 Songs according to Billboard Magazine. 
 
-TODO<More about the dataset and how it was cleaned......>
+TODO[More about the dataset and how it was cleaned......]
