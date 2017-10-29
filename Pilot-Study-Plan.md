@@ -16,6 +16,6 @@ We will conduct R analysis of the data, to find how popular names vary with bree
 
 # Music
 
-For our pilot study we will be analyzing Billboard's Top 100 Songs from 1949-2016. We will be studying the lyrics of these songs and identifying the occurrences per year of a word. This will help us understand the relationship between lyrics and popular music trends. For example, if we see that a certain word has been used frequently in a year or a period of years, then it shows that lyrical similarity has influence on musical preferences and tastes. 
+For our pilot study we will be analyzing Billboard's Top 100 Songs from 1940-2016. We will be studying the lyrics of these songs and identifying the occurrences per year of a word. This will help us understand the relationship between lyrics and popular music trends. For example, if we see that a certain word had occurred frequently within songs of a specific year or a period of years, then we will be able to better connect songs based on lyrics and time. It also demonstrates that musical preferences and tastes of a population are influenced by lyrical similarity. We can use this assumption and apply it to individuals, in order to recommend songs to them based on lyrical similarity. 
 
-We are using data from http://billboardtop100of.com. 
+We are using data from http://billboardtop100of.com. This includes a comprehensive list of a year's Top 100 Songs according to Billboard Magazine. 
