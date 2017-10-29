@@ -10,4 +10,11 @@ Uncertainties/Assumptions:
 4. The size/personality of the dog breed affects appropriate names for it. 
 5. People like dog names that can can have cute nicknames (or are already pretty short). 
 
-## Question 2: 
+## Question 2: What song should be played next?
+
+Uncertainties/Assumptions:
+
+1. People's prior music preference/taste is an indication of their future music preference/taste. 
+2. If someone likes a song in a certain genre, they will like other songs of that genre.
+3. If someone likes a song with certain lyrics, they will like other songs with similar lyrics.
+4. Lyrical similarity is defined as songs that have common words/themes.
