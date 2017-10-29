@@ -16,10 +16,19 @@ We will conduct R analysis of the data, to find how popular names vary with bree
 
 # Music
 
-For our pilot study we will be analyzing Billboard's Top 100 Songs from 1940-2016. We will be studying the lyrics of these songs and identifying the occurrences per year of a word. This will help us understand the relationship between lyrics and popular music trends. For example, if we see that there are certain words that occur frequently within songs of a specific year or a period of years, then it demonstrates that musical preferences/tastes of a population are influenced by lyrical similarity. We can use this assumption and apply it to individuals, in order to recommend songs to them using lyrical similarity. The visualization that we build will also help us identify connections between songs based on common words, as well as time.
+For our pilot study we will be analyzing the Top 100 Songs from 1940-2016. We will be studying the lyrics of these songs and identifying the occurrences per year of a word. This will help us understand the relationship between lyrics and popular music trends. For example, if we see that there are certain words that occur frequently within songs of a specific year or a period of years, then it demonstrates that musical preferences/tastes of a population are influenced by lyrical similarity. We can use this assumption and apply it to individuals, in order to recommend songs to them using lyrical similarity. The visualization that we build will also help us identify connections between songs based on common words, as well as time.
 
-We are using data from http://billboardtop100of.com. This includes a comprehensive list of a year's Top 100 Songs according to Billboard Magazine. 
+We are using data from http://billboardtop100of.com. This includes a comprehensive list of a year's Top 100 Songs according to Billboard Magazine. Combined with data from Lyrics Wikia, for the lyrics of the songs.
 
-TODO[More about the dataset and how it was cleaned and analyzed......]
+Assumptions made about the data:
+- All songs have lyrics.
+- Song names and artist’s names are accurate and formatted properly.
+- The songs we look at represent the year as a whole.
 
-We will use R to do our data analysis and build the visualizations. 
+We will use Python to do our data analysis and build the visualizations. 
+
+Irregularities found while testing:
+- Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
+- Certain years had no lyrics for songs with 1941 being the most at 53 song lyrics missing
+   - Skews data since we are only looking at 47 songs per year now
+   - We take this into account when building the graph
