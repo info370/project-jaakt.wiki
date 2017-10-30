@@ -48,29 +48,37 @@ When separating top dog names by gender, we found name popularity distribution i
 
 ### Top Names by Borough
 **Bronx**
-1. MAX (146)
-2. BELLA (144)
+1. MAX (149)
+2. BELLA (146)
 3. ROCKY (141)
 
 **Brooklyn**
-1. BELLA (279)
-2. MAX (266)
-3. CHARLIE (197)
+1. BELLA (285)
+2. MAX (271)
+3. CHARLIE (201)
 
 **Manhattan**
-1. LUCY (347)
-2. CHARLIE (346)
+1. LUCY (348)
+2. CHARLIE (347)
 3. LOLA (310)
 
 **Queens**
-1. MAX (286)
-2. BELLA (281)
-3. ROCKY (232)
+1. BELLA (290)
+2. MAX (290)
+3. ROCKY (239)
 
 **Staten Island**
 1. BELLA (182)
 2. MAX (134)
 3. ROCKY (125)
+
+### Average Name Length per Borough
+(Rounded to nearest whole number)
+**Bronx**: 3 characters
+**Brooklyn**: 4
+**Manhattan**: 4
+**Queens**: 4
+**Staten Island**: 3
 
 When we separated top dog names by borough, we found that the top 2 names for Bronx, Brooklyn, Queens and Staten Islands were all BELLA and MAX. This indicates that popular names trends tend to stay consistent across locations. However, for Manhattan the top two names were LUCY and CHARLIE. This finding demonstrates that location can still have some influence on name choice. 
 
