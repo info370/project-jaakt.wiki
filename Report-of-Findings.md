@@ -95,7 +95,7 @@ When we separated top dog names by breed, we found quite a bit of variation betw
 
 ### Findings regarding the Dataset
 
-We had to do some initial cleaning of the data in order to begin our analysis. This was mostly related to data values that were NULL, not provided or unknown. This is something we need to keep in mind when collecting or finding datasets for our actual study. We will want to make sure that all necessary fields, such as gender, breed, location, age, and any other quality about the dog that we want to study is included and the data is formatted properly. We also need to consider the fact that certain trends or patterns in relation to that field may be lost or skewed, since some data is missing. 
+We had to do some initial cleaning of the data in order to begin our analysis. This was mostly related to data values that were NULL, not provided or unknown. This is something we need to keep in mind when collecting or finding datasets for our final study. We will want to make sure that all necessary fields, such as gender, breed, location, age, and any other quality about the dog that we want to study is included and the data is formatted properly. We also need to consider the fact that certain trends or patterns in relation to that field may be lost or skewed, since some data is missing. 
 
 
 # Music
@@ -116,6 +116,6 @@ We found with these three word searches that modern slang, such as "twerk" is us
 
 ### Findings regarding the Dataset
 
-We noticed a few irregularities and inconsistencies in the formatting of the data. For example, Years 2013, 1940, 1942, 1943, 1944 were formatted differently, which lead to some trouble when scraping the data. This finding demonstrates that data that is compiled across many years and scraped from different sources may lead to data integration and consolidation issues. Moving forwards, we will have to keep this in mind during the data selection, scraping and analysis process of our final study.
+We noticed a few irregularities and inconsistencies in the formatting of the data. For example, Years 2013, 1940, 1942, 1943, 1944 were formatted differently, which lead to some trouble when scraping the data. This finding demonstrates that data that is compiled across many years and scraped from different sources may lead to data integration and consolidation issues. Moving forward, we will have to keep this in mind during the data selection, scraping and analysis process of our final study.
 
 We also noticed that some years had songs that did not have lyrics. 1941 had the most, with 53 song lyrics missing. We will need to take into account how missing lyric data may impact our models or visualizations. For example, in our pilot study this caused the data to be skewed. So the years with less songs per year had to be adjusted when building the graphs. Secondly, this finding contradicts our initial assumption that all songs have lyrics. This will affect our study as it means we will not be able to recommend some songs based on lyrical similarity. We may need to explore other song qualities and relationships, in order to connect these songs on something other than lyrics.
