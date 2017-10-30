@@ -11,7 +11,7 @@ The dataset isn't perfect for our needs and needs to be cleaned before we can pe
 
 The cleaned dataset resulted in 106,373 entries.
 
-We will conduct R analysis of the data, to find how popular names vary with breed and gender. We will also look at general name popularity trends. 
+We will conduct R analysis of the data, to find how popular names vary across these different characteristics. We will also look at general name popularity trends. 
 
 
 # Music
@@ -26,9 +26,3 @@ Assumptions made about the data:
 - All songs have lyrics.
 - Song names and artist’s names are accurate and formatted properly.
 - The songs we look at represent the year as a whole.
-
-Irregularities found while testing:
-- Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
-- Certain years had no lyrics for songs with 1941 being the most at 53 song lyrics missing
-   - Skews data since we are only looking at 47 songs per year now
-   - We take this into account when building the graph
