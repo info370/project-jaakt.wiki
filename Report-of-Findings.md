@@ -2,7 +2,7 @@
 
 Our pilot study helped us get a better understanding of popular dog names. We were able to identify the most popular dog names, and saw how that differed between gender, borough(location) and dog breed. Now we are more familiar with what makes a dog name popular, and what qualities or contexts can affect that. 
 
-## Findings
+### Name Length
 
 We found that the average length of a dog name is 4 characters. Which confirms one of our assumptions that dog owners prefer shorter names. 
 		
