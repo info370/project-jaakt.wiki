@@ -89,7 +89,7 @@ When we separated top dog names by borough, we found that the top 2 names for Br
 
 ### Breed
 
-When we separated top dog names by breed, we found quite a bit of variation between breeds. For example, the most popular name for Yorkshire Terriers was COCO and for Malteses it was BELLA. While these names are different, they both occur in the Top 10 most popular names. Which indicates that the popular names trends still tend to be applied across all breeds. However, we also identified certain breeds that had less common names that were not in the Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. These findings shows us that dog breed does have an influence name choice. 
+When we separated top dog names by breed, we found quite a bit of variation between breeds. For example, the most popular name for Yorkshire Terriers was COCO and for Malteses it was BELLA. While these names are different, they both occur in the Top 10 most popular names. Which indicates that the popular name trends still tend to be applied across all breeds. However, we also identified certain breeds whose top name was not included in the Overall Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. This indicates that certain breed prefer less common names. Overall, these findings shows us that dog breed does have an influence on name choice. 
 
 # Music
 [Report of findings from pilot study and how they inform design of main study.]
