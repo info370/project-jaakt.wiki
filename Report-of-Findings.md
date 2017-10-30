@@ -101,7 +101,14 @@ We had to do some initial cleaning of the data in order to begin our analysis. T
 # Music
 For our research study in music, we analyzed the repetition of words in Billboard Top 100 songs for each year from 1949-2016. We wrote script that was able to visualize this data in a bar chart that displays the number of times that songs repeat a given phrase or word and provides more specific information about the song which contains the most repetition of that word throughout the our chosen time period. Our script can be used to look up any word, however some of the words that we chose to initially analyze for this pilot study were "twerk", "happy" and phone.
 
+*Twerk*
 ![twerk](https://github.com/info370/project-jaakt/blob/master/twerk.png?raw=true)
+
+*Happy*
+![happy](https://github.com/info370/project-jaakt/blob/master/happy.png?raw=true)
+
+*Phone*
+![phone](https://github.com/info370/project-jaakt/blob/master/phone.png?raw=true)
 
 ### Irregularities found while testing:
 - Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
