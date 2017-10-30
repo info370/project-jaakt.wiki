@@ -1,6 +1,8 @@
 # Dog Names
 
-Our pilot study helped us get a better understanding of popular dog names. We were able to identify the most popular dog names in New York City, and analyzed how the top names differed between gender, borough(location) and dog breed. Now we are more familiar with the qualities and contexts that may influence a dog owner's naming choice. 
+Through our exploratory data analysis we were able to better understand the characteristics of our data, clarify some of our uncertainties regarding our decision context and gain new insight. We can use these findings to help inform the way in which we design and approach our study moving forward. 
+
+Overall, this pilot study helped us form a better understanding of popular dog names. We identified the most popular dog names in New York City, and analyzed how the top names differed between gender, borough(location) and dog breed. Now we are more familiar with the qualities and contexts that may influence a dog owner's naming choice.
 
 ### Name Length
 
@@ -44,7 +46,7 @@ We found that the average length of a dog name is 4 characters. Which confirms o
 9. OLIVER (366)		
 10. MILO (350)	
 
-When separating top dog names by gender, we found name popularity distribution is fairly similar between genders. The top male and female name had roughly ~1100 occurrences, and the following top 9 names also had similar number of occurrences for both male and females. This finding shows us that although popular dog names differ between gender, the use of popular names is applied to both. This helps support our assumption that dog owners tend to use common/popular dog names when naming their dog.
+When separating top dog names by gender, we found name popularity distribution is fairly similar between genders. The top male and female name had roughly ~1100 occurrences, and the following top 9 names also had similar number of occurrences for both male and females. This finding shows us that although popular dog names differ between gender, the use of popular names is applied to both. This supports our assumption that there are dog owners that use common/popular dog names when naming their dog.
 
 ### Top Names by Borough
 **Bronx**
@@ -85,11 +87,11 @@ When separating top dog names by gender, we found name popularity distribution i
 
 **Staten Island**: 3
 
-When we separated top dog names by borough, we found that the top 2 names for Bronx, Brooklyn, Queens and Staten Islands were all BELLA and MAX. This indicates that popular names trends tend to stay consistent across locations. However, for Manhattan the top two names were LUCY and CHARLIE. This finding demonstrates that location can still have some influence on name choice. 
+When we separated top dog names by borough, we found that the top 2 names for Bronx, Brooklyn, Queens and Staten Islands were all BELLA and MAX. This indicates that popular names trends tend to stay consistent across locations. However, for Manhattan the top two names were LUCY and CHARLIE. This finding demonstrates that location does still have some influence on name choice. 
 
 ### Breed
 
-When we separated top dog names by breed, we found quite a bit of variation between breeds. For example, the most popular name for Yorkshire Terriers was COCO and for Malteses it was BELLA. While these names are different, they both occur in the Top 10 most popular names. Which indicates that the popular name trends still tend to be applied across all breeds. However, we also identified certain breeds whose top name was not included in the Overall Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. This indicates that certain breed prefer less common names. Overall, these findings shows us that dog breed does have an influence on name choice. 
+When we separated top dog names by breed, we found quite a bit of variation between breeds. For example, the most popular name for Yorkshire Terriers was COCO and for Malteses it was BELLA. While these names are different, they both occur in the Top 10 most popular names. Which indicates that popular name trends still tend to be applied across all dog breeds. However, we also identified certain breeds whose top name was not included in the Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. This indicates that dogs owners of certain breeds of dogs tend to prefer less common names. Overall, these findings shows us that dog breed does have an influence on name choice. 
 
 # Music
 [Report of findings from pilot study and how they inform design of main study.]
