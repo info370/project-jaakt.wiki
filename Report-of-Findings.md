@@ -101,6 +101,8 @@ We had to do some initial cleaning of the data in order to begin our analysis. T
 # Music
 For our research study in music, we analyzed the repetition of words in Billboard Top 100 songs for each year from 1949-2016. We wrote script that was able to visualize this data in a bar chart that displays the number of times that songs repeat a given phrase or word and provides more specific information about the song which contains the most repetition of that word throughout the our chosen time period. Our script can be used to look up any word, however some of the words that we chose to initially analyze for this pilot study were "twerk", "happy" and phone.
 
+Our pilot research allowed us to create this tool which will subsequently be used to analyze whichever words or phrases we wish to proceed with.
+
 *Twerk*
 ![twerk](https://github.com/info370/project-jaakt/blob/master/twerk.png?raw=true)
 
@@ -109,6 +111,8 @@ For our research study in music, we analyzed the repetition of words in Billboar
 
 *Phone*
 ![phone](https://github.com/info370/project-jaakt/blob/master/phone.png?raw=true)
+
+We found with these three word searches that modern slang, such as "twerk" is used almost exclusively in contemporary popular music, with the usage only beginning in the early 2000s. Another more common word throughout history, "happy" was more evenly distributed across time than others. Almost every year had a song with repetition of "happy", although certain songs, such as "Don't Worry, Be Happy" by Bobby McFerrin had a high repetition of it that surpassed other years considerably. Another trend we observed was the use of "phone" in popular songs. This distribution is skewed to the right, with higher frequencies occurring in the 1990s and 2000s. This may be because this is when mobile phones became much more available to consumers, however, would require more digging.
 
 ### Irregularities found while testing:
 - Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
