@@ -96,5 +96,5 @@ When we separated top dog names by breed, we found quite a bit of variation betw
 # Music
 For our research study in music, we analyzed the repetition of words in Billboard Top 100 songs for each year from 1949-2016. We wrote script that was able to visualize this data in a bar chart that displays the number of times that songs repeat a given phrase or word and provides more specific information about the song which contains the most repetition of that word throughout the our chosen time period. Our script can be used to look up any word, however some of the words that we chose to initially analyze for this pilot study were "twerk", "happy" and phone.
 
-![twerk](https://info370a-fa17.slack.com/files/U7CDPGWDA/F7SF5RGTG/screen_shot_2017-10-29_at_4.37.49_am.png)
+![twerk](https://files.slack.com/files-tmb/T7BLJU9QQ-F7SF5RGTG-ad1ee27ba0/screen_shot_2017-10-29_at_4.37.49_am_1024.png)
 
