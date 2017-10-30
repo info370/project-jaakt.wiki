@@ -93,8 +93,18 @@ When we separated top dog names by borough, we found that the top 2 names for Br
 
 When we separated top dog names by breed, we found quite a bit of variation between breeds. For example, the most popular name for Yorkshire Terriers was COCO and for Malteses it was BELLA. While these names are different, they both occur in the Top 10 most popular names. Which indicates that popular name trends still tend to be applied across all dog breeds. However, we also identified certain breeds whose top name was not included in the Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. This indicates that dogs owners of certain breeds of dogs tend to prefer less common names. Overall, these findings shows us that dog breed does have an influence on name choice. 
 
+### Findings regarding the Dataset
+
+We had to do some initial cleaning of the data in order to begin our analysis. This was mostly related to data values that were NULL, not provided or unknown. This is something we need to keep in mind when collecting or finding datasets for our actual study. We will want to make sure that all necessary fields, such as gender, breed, location, age, and any other quality about the dog that we want to study is included and the data is formatted properly. We also need to consider the fact that certain trends or patterns in relation to that field may be lost or skewed, since some data is missing. 
+
+
 # Music
 For our research study in music, we analyzed the repetition of words in Billboard Top 100 songs for each year from 1949-2016. We wrote script that was able to visualize this data in a bar chart that displays the number of times that songs repeat a given phrase or word and provides more specific information about the song which contains the most repetition of that word throughout the our chosen time period. Our script can be used to look up any word, however some of the words that we chose to initially analyze for this pilot study were "twerk", "happy" and phone.
 
 ![twerk](https://slack-files.com/T7BLJU9QQ-F7SF5RGTG-78851e5d4c)
 
+### Irregularities found while testing:
+- Years 2013, 1940, 1942, 1943, 1944 were formatted differently so had trouble scraping it properly
+- Certain years had no lyrics for songs with 1941 being the most at 53 song lyrics missing
+   - Skews data since we are only looking at 47 songs per year now
+   - We take this into account when building the graph
