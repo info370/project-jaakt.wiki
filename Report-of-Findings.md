@@ -4,29 +4,67 @@ Our pilot study helped us get a better understanding of popular dog names.
 
 We found that the found that the average of a dog name is 4 characters. Which confirms one of our assumptions that dog owners prefer shorter names. 
 		
-**Top 10 Female Names:**
-1. BELLA 1193		
-1. LOLA	791		
-1. LUCY	706		
-1. DAISY 649		
-1. COCO	599		
-1. PRINCESS 598		
-1. MOLLY 517		
-1. CHLOE 462		
-1. LUNA	428		
-1. MAGGIE 392	
+## Top 10 Names Overall
+1. BELLA (1195)		
+2. MAX (1153)	
+3. CHARLIE (856)	
+4. COCO (852)			
+5. ROCKY (823)	
+6. LOLA (795)			
+7. LUCKY (723)			
+8. LUCY (710)			
+9. BUDDY (676)			
+10. DAISY (649)			
 
-**Top 10 Male Names:**
-1. MAX	1135		
-1. ROCKY 810		
-1. CHARLIE 758		
-1. BUDDY 671		
-1. LUCKY 609		
-1. TEDDY 474		
-1. TOBY	442		
-1. JACK	420		
-1. OLIVER 366		
-1. MILO	350	
+## Top 5 Female Names
+1. BELLA (1193)
+2. LOLA	(791)		
+3. LUCY	(706)		
+4. DAISY (649)		
+5. COCO	(599)		
+6. PRINCESS (598)		
+7. MOLLY (517)		
+8. CHLOE (462)		
+9. LUNA	(428)		
+10. MAGGIE (392)	
+
+## Top 10 Male Names
+1. MAX	(1135)		
+2. ROCKY (810)		
+3. CHARLIE (758)		
+4. BUDDY (671)		
+5. LUCKY (609)		
+6. TEDDY (474)		
+7. TOBY	(442)		
+8. JACK	(420)		
+9. OLIVER (366)		
+10. MILO (350)	
+
+## Top Names by Borough
+**Bronx**
+1. MAX (146)
+2. BELLA (144)
+3. ROCKY (141)
+
+**Brooklyn**
+1. BELLA (279)
+2. MAX (266)
+3. CHARLIE (197)
+
+**Manhattan**
+1. LUCY (347)
+2. CHARLIE (346)
+3. LOLA (310)
+
+**Queens**
+1. MAX (286)
+2. BELLA (281)
+3. ROCKY (232)
+
+**Staten Island**
+1. BELLA (182)
+2. MAX (134)
+3. ROCKY (125)
 
 These findings show that name popularity distribution is fairly similar between genders. The top male and female name had roughly ~1100 occurrences, and the following top 9 names also had similar number of occurrences for both male and females. This finding shows us that although popular dog names differ between gender, the use of popular names is applied to both.
 
