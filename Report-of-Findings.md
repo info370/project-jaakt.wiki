@@ -16,7 +16,7 @@ We found that the average length of a dog name is 4 characters. Which confirms o
 9. BUDDY (676)			
 10. DAISY (649)			
 
-## Top 5 Female Names
+## Top 10 Female Names
 1. BELLA (1193)
 2. LOLA	(791)		
 3. LUCY	(706)		
