@@ -1,8 +1,8 @@
 # Dog Names
 
-Through our exploratory data analysis we were able to better understand the characteristics of our data, clarify some of our uncertainties regarding our decision context and gain new insight. We can use these findings to help inform the way in which we design and approach our study moving forward. 
+Through our exploratory data analysis we were able to identify some trends and patterns within our data, clarify some of our uncertainties regarding our decision context, and gain new insight. We can use these initial findings to help inform the way in which we design and approach our study moving forward. 
 
-Overall, this pilot study helped us form a better understanding of popular dog names. We identified the most popular dog names in New York City, and analyzed how the top names differed between gender, borough(location) and dog breed. Now we are more familiar with the qualities and contexts that may influence a dog owner's naming choice.
+Overall, this pilot study using NYC dog data helped us form a better understanding of popular dog names and its relationship to naming choice. We were able to identify popular dog names, analyze how the top names differed between gender, borough(location) and dog breed, as well as find other common name characteristics across the NYC dogs. Now we are more familiar of some of the qualities and contexts that may influence a dog owner's naming choice. 
 
 ### Name Length
 
