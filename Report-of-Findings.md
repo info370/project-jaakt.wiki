@@ -68,7 +68,7 @@ We found that the found that the average of a dog name is 4 characters. Which co
 
 These findings show that name popularity distribution is fairly similar between genders. The top male and female name had roughly ~1100 occurrences, and the following top 9 names also had similar number of occurrences for both male and females. This finding shows us that although popular dog names differ between gender, the use of popular names is applied to both.
 
-When we separated dog names by borough we found that popular names differed between the different areas of New York City. For example, the most female and male dog name for Queens and Brooklyn was BELLA AND MAX, but for Manhattan it was LUCY AND CHARLIE. This finding demonstrates that that popular names may differ between different locations.
+When we separated dog names by borough, we found that the top 2 names for Bronx, Brooklyn, Queens and Staten Islands were all BELLA AND MAX. This indicates that popular names trends tend to stay consistent across locations. However, for Manhattan the top two names were LUCY AND CHARLIE. This finding demonstrates that popular names can still be influenced by location.
 
 When we separated dog names by breed we found that popular names differed between dog breeds. For example, the most popular name for Yorkshire Terriers was	COCO and for Malteses it was BELLA. While these names are different they both  occur in the Top 10 most popular names. Other breed tended to have less common names that were not in the Top 10 most popular names. For example, the most popular name for shih tzus was OREO, and the most popular name for American Pit Bull Terrier/Pit Bull was BLUE. These findings shows us that there is relationship between dog breed and name choice. 
 
