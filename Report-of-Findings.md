@@ -74,10 +74,15 @@ When separating top dog names by gender, we found name popularity distribution i
 
 ### Average Name Length per Borough
 (Rounded to nearest whole number)
+
 **Bronx**: 3 characters
+
 **Brooklyn**: 4
+
 **Manhattan**: 4
+
 **Queens**: 4
+
 **Staten Island**: 3
 
 When we separated top dog names by borough, we found that the top 2 names for Bronx, Brooklyn, Queens and Staten Islands were all BELLA and MAX. This indicates that popular names trends tend to stay consistent across locations. However, for Manhattan the top two names were LUCY and CHARLIE. This finding demonstrates that location can still have some influence on name choice. 
