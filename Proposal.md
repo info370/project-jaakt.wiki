@@ -18,12 +18,6 @@ https://data.seattle.gov/Community/Seattle-Pet-Licenses/jguv-t9rb Data provided 
 
 https://github.com/Kaz-A/dog_names/  Collected by the NYC Department of Health, and is based on the 2015 results. Provided by a GitHub user because NYC does not release the raw data to the public unfortunately. This dataset lists dog’s name, breed, gender, age, and owner’s borough. The law is that every dog 4 months or older in New York City must be licensed.
 
-We may also choose to scrape data from these websites, that contain aggregated dog name information:
-* http://dogtime.com/dog-names (Top dog names, based on data from VPI pet insurance, the largest pet insurance company)
-* http://www.mans-best-friend.org.uk/puppy-dog-names-by-breed.htm (Dog Names and Breeds Site Index)
-* https://www.rover.com/blog/dog-names/ (Good link for city/location specific analysis)
-* http://www.dogbreedplus.com/dog_names/dog_names_by_breed.htm (Good for breed analysis)
-
 ### Who is affected by those decisions? Depending on the domain of your data, there may be a variety of audiences interested in using your analysis. You should hone in on one of these audiences.
 Dog owners, veterinarians, friends of dog owners, dog sitters, and anyone else interacting with dogs. We are mainly focusing on new dog owners or caregivers who will be naming dogs. Other audiences would not be interested in using the tool as they do not have a dog to name. However they may decide to use it for fun. Animal shelters may also be able to benefit from this data, as it would help them choose a popular name so that the dog would be more adoptable. 
 
@@ -87,7 +81,7 @@ Akash: (I can do the webscraping and help out with the shiny app, I built one la
 
 * Not having enough data for each year 
 
-To mitigate this, we will make sure we have enough data for each breed we want to analyze each year. We may also choose to supplement our datasets with website data, as they seem to have more comprehensive data regarding breeds and years. 
+To mitigate this, we will make sure we have enough time data overall and across dog breed, gender, location, etc. If we do not have enough data we may also choose to supplement our datasets with website data, as they seem to have more comprehensive data and can help fill in any missing information that our main datasets do not include. 
 Websites with aggregated dog name information:
 http://dogtime.com/dog-names (Top dog names, based on data from VPI pet insurance, the largest pet insurance company)
 http://www.mans-best-friend.org.uk/puppy-dog-names-by-breed.htm (Dog Names and Breeds Site Index)
