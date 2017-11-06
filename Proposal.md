@@ -77,9 +77,7 @@ Getting data enough data to be year specific. By this I mean it will be hard to 
 ### Define the division of responsibility between group members.
 Akash: (I can do the webscraping and help out with the shiny app, I built one last year for my INFO 201 project so I have some experience {but low key forgot everything})
 
-### Identify 1-3 "risks" to your project and how you plan to mitigate them. That is, what things do you think might turn out to be more difficult than planned? And how will you mitigate these risks?
-
-Risks:
+### Identify 1-3 "risks" to your project and how you plan to mitigate them. 
 
 Enough data from each year 
 
