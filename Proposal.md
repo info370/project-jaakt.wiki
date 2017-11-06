@@ -37,7 +37,7 @@ Sub-goals:
 
 ### What will be the format of your final product (Shiny app, HTML page or slideshow compiled with KnitR, etc.)?
 
-The final product of our project will be a Shiny Application, or some interactive web application that can show our findings and allow viewers to see the timeless name recommendations. 
+The final product of our project will be a Shiny Application, or some interactive web application that can showcase the finding and allows users to view our timeless name suggestions, and potentially filter the results by certain dog qualities (such as breed, size, gender). 
 
 ### Do you anticipate any specific data collection / data management challenges?
 * For past dog name registration data, we might need to make a public records request in order to access the data.
@@ -46,14 +46,14 @@ The final product of our project will be a Shiny Application, or some interactiv
 
 
 ### What new technical skills will need to learn in order to complete your project?
-* If we build a shiny app, we will need to learn how to do that, but it shouldn’t be too challenging. 
-* We also might need to research new methods of analysis/modeling based on our specific project needs.
+* If we build a Shiny Application, we will need to learn how to do that, but it shouldn’t be too challenging. 
+* We also might need to research new methods of analysis/modeling based on our specific project needs. Such as the best or most appropriate way to define and calculate popularity/timelessness. 
 * Beautiful Soup for scraping websites. Fairly easy to pick up if you have experience with Python.
 
 ### How will you conduct you analysis? Please include a detailed description of your intended modeling approach.
-We will be analyzing dog name data, in order to identify timeless dog names. Time and dog name are two of the main inputs for understanding timelessness. By modeling dog name frequencies across time, we can identify the most popular dog names certain time periods, and the names that have remained popular for the longest time. 
+We will be analyzing dog name data, in order to identify and suggest timeless dog names. Time and dog name are two of the main inputs for understanding timelessness. By modeling dog name frequencies across time, we can figure out the most popular dog names for certain time periods, and the names that have remained popular for the longest time. 
 
-Our analysis will also include other factors of a dog, such as its breed, size and gender. We will also create models that showcase the popular name trends for these factors, as well as the commonalities and differences between these factors. Our analysis aims to identify timeless dog names and the qualities that affect timelessness. Our end results should allow us to output timeless dog names suggestions, both overall and for specific categories of dogs. Our predictive model could also potentially allow us to calculate what modern names may become timeless in the future. 
+Our analysis will also include other features of a dog, such as its breed, size and gender. We model the popular name trends for these factors, as well as the commonalities and differences between these factors. For example, we may find that certain names are more popular for large dogs but not for small dogs, or that certain names are more popular for certain breeds but not for others. Overall, our analysis aims to identify timeless dog names and the qualities that affect timelessness. Our end results should output timeless dog names suggestions, both overall and for specific categories of dogs. Our model could also potentially allow us to predict what modern names may become timeless in the future.
 
 ### What major challenges do you anticipate?
 Getting data enough data to be year specific. By this I mean it will be hard to put a time on our data. Most of the websites have the ‘current’ standing and are vague on when the data was taken or published. Furthermore, the definition of timeless will be hard to determine. There may be other factors from just how frequent the name appears, but it will be hard to decide what is the most important. 
