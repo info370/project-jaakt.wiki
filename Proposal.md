@@ -1,7 +1,5 @@
 # Section 1: Project Description
 
-This is a written, non-technical description of your project. This section should give anyone reading this document an idea of what question you are trying to answer and how this will inform a decision. Depending on the specifics of your project, you should outline the answers to these (and perhaps other) questions:
-
 ### What decision-making context will you support? What are some decisions in that context you might support? 
 Our decision-making context is getting a dog. Some decisions in this context are what to name your dog, what to feed your dog, how often to walk your dog, where to walk your dog, whether to hire a dog-sitter, whether to hire a dog-walker, what dog parks to go to based on popularity or crowdedness, etc.  
 
@@ -55,11 +53,47 @@ Beautiful Soup for scraping websites. Fairly easy to pick up if you have experie
 
 ### How will you conduct you analysis? Please include a detailed description of your intended modeling approach.
 We will conduct our analysis by analyzing years of dog name data, overall and for specific categories of dogs. We will produce top dog names for various years for dogs of different sizes, breeds, gender, etc. Analyzing the popularity of top dog names over the years to see which ones have remained popular for the longest time (with some measurement of timelessness which we will have to decide upon), will reveal to us which names are timeless. We will also conduct analysis to figure out what timeless names might have in common, which could potentially allow us to predict what modern names may become timeless. 
-What major challenges do you anticipate?
+
+### What major challenges do you anticipate?
 Getting data enough data to be year specific. By this I mean it will be hard to put a time on our data. Most of the websites have the ‘current’ standing and are vague on when the data was taken or published. Furthermore, the definition of timeless will be hard to determine. There may be other factors from just how frequent the name appears, but it will be hard to decide what is the most important. 
 
 
-
-
-
 # Section 3: Logistics
+
+### Plan
+1. Gather data from sources 
+* Figuring out what websites to use
+* Web scraping from sources
+* Getting data from the government 
+* Fill out requests if needed
+2. Organize the data based on time and other features we want to analyze
+* Figuring out what features are important/have access too 
+* See if important features are available through all sources we use
+* Sorting by gender and breed
+3. Review and analyze our data in order to identify trends for which names could be timeless
+* Pick the features that we want to use when picking the name
+4. Building an interface for our report
+* Use Shiny App to build an interactive website 
+
+### Define the division of responsibility between group members.
+Akash: (I can do the webscraping and help out with the shiny app, I built one last year for my INFO 201 project so I have some experience {but low key forgot everything})
+
+### Identify 1-3 "risks" to your project and how you plan to mitigate them. That is, what things do you think might turn out to be more difficult than planned? And how will you mitigate these risks?
+
+Risks:
+
+Enough data from each year 
+
+* Make sure we have enough data for each breed we want to analyze each year 
+* Can mitigate by using websites 
+* They seem to have more breed data
+
+Getting access to data
+
+* We have to make a public records request to get access to prior years data 
+* Can mitigate if we don’t get it by using online websites for our data
+
+Access to clean data
+
+* We need to make sure the data we choose is clean and has consistent formatting for breeds of dogs and names so we are able to group categories together.
+* Missing information might make analyzing data difficult depending on the quantity of it.
