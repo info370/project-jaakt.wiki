@@ -10,13 +10,19 @@ What should you name your dog if you want your dog’s name to be timeless?
 Dog owners
 
 ### Why does this decision matter to them?
-Many dog owners treat their pets like their own children. Therefore, the name chosen for the dog holds a lot of value. Some dog names go into style, and others get old and outdated. Usually dogs are not with you for your whole life but are still very much an important and integral part of one’s life. It can be very important to some that the name they choose for their dog will always be a cool/memorable name. This choosen name is also what the dog will learn to respond to, and it’s something that the dog owner and other people will have to call it for the rest of its life. That is why this decision can matter quite a bit to the dog owner.
+Many dog owners treat their pets like their own children. Therefore, the name chosen for the dog holds a lot of value. Some dog names go into style, and others get old and outdated. Usually dogs are not with you for your whole life but are still very much an important and integral part of one’s life. It can be very important to some that the name they choose for their dog will always be a cool/memorable name. This choosen name is also what the dog will learn to respond to, and it’s something that the dog owner and other people will have to call it for the rest of its life. So a lot of though may go into this decision.
 
 ### What data will you work with? Please include background on who collected the data, where you accessed it, and any additional information we should know about how this data came to be.
-* Ari: (Here’s where we decide if we wanna stay with Seattle data, or use nation-wide data or whatever)
-* Akash: (I think we should go nation-wide since we’d have more data)
-* https://data.seattle.gov/Community/Seattle-Pet-Licenses/jguv-t9rb Data provided by the City of Seattle Department of Finance and Administrative Services. This dataset contains active/current Seattle pet licenses, including animal type (species), pet's name, breed and the owner's ZIP code. Might need to make a public records request for previous years’ data.
-* https://github.com/Kaz-A/dog_names/ Or we can go with NYC data. Collected by the NYC Department of Health, and is based on the 2015 results. Provided by a GitHub user because NYC does not release the raw data to the public unfortunately. This dataset lists dog’s name, breed, gender, age, and owner’s borough. The law is that every dog 4 months or older in New York City must be licensed.
+
+https://data.seattle.gov/Community/Seattle-Pet-Licenses/jguv-t9rb Data provided by the City of Seattle Department of Finance and Administrative Services. This dataset contains active/current Seattle pet licenses, including animal type (species), pet's name, breed and the owner's ZIP code. Might need to make a public records request for previous years’ data.
+
+https://github.com/Kaz-A/dog_names/  Collected by the NYC Department of Health, and is based on the 2015 results. Provided by a GitHub user because NYC does not release the raw data to the public unfortunately. This dataset lists dog’s name, breed, gender, age, and owner’s borough. The law is that every dog 4 months or older in New York City must be licensed.
+
+We may also choose to scrape data from these websites, that contain aggregated dog name information:
+* http://dogtime.com/dog-names (Top dog names, based on data from VPI pet insurance, the largest pet insurance company)
+* http://www.mans-best-friend.org.uk/puppy-dog-names-by-breed.htm (Dog Names and Breeds Site Index)
+* https://www.rover.com/blog/dog-names/ (Good link for city/location specific analysis)
+* http://www.dogbreedplus.com/dog_names/dog_names_by_breed.htm (Good for breed analysis)
 
 ### Who is affected by those decisions? Depending on the domain of your data, there may be a variety of audiences interested in using your analysis. You should hone in on one of these audiences.
 Dog owners, veterinarians, friends of dog owners, dog sitters, and anyone else interacting with dogs. We are mainly focusing on new dog owners or caregivers who will be naming dogs. Other audiences would not be interested in using the tool as they do not have a dog to name. However they may decide to use it for fun. Animal shelters may also be able to benefit from this data, as it would help them choose a popular name so that the dog would be more adoptable. 
@@ -60,37 +66,38 @@ Getting data enough data to be year specific. By this I mean it will be hard to 
 # Section 3: Logistics
 
 ### Plan
-1. Gather data from sources 
+1. Gather data from sources (completed by Nov 12)
 * Figuring out what websites to use
 * Web scraping from sources
 * Getting data from the government 
 * Fill out requests if needed
-2. Organize the data based on time and other features we want to analyze
+2. Organize the data based on time and other features we want to analyze (completed by Nov 22)
 * Figuring out what features are important/have access too 
 * See if important features are available through all sources we use
-* Sorting by gender and breed
-3. Review and analyze our data in order to identify trends for which names could be timeless
+* Sorting by gender and breed 
+3. Review and analyze our data in order to identify trends for which names could be timeless (completed by Nov 30)
 * Pick the features that we want to use when picking the name
-4. Building an interface for our report
+4. Build an interface for our report (completed by Dec 10)
 * Use Shiny App to build an interactive website 
 
 ### Define the division of responsibility between group members.
 Akash: (I can do the webscraping and help out with the shiny app, I built one last year for my INFO 201 project so I have some experience {but low key forgot everything})
 
-### Identify 1-3 "risks" to your project and how you plan to mitigate them. 
+### Identify "Risks" to your project and how you plan to mitigate them. 
 
-Enough data from each year 
+* Not having enough data for each year 
 
-* Make sure we have enough data for each breed we want to analyze each year 
-* Can mitigate by using websites 
-* They seem to have more breed data
+To mitigate this, we will make sure we have enough data for each breed we want to analyze each year. We may also choose to supplement our datasets with website data, as they seem to have more comprehensive data regarding breeds and years. 
+Websites with aggregated dog name information:
+http://dogtime.com/dog-names (Top dog names, based on data from VPI pet insurance, the largest pet insurance company)
+http://www.mans-best-friend.org.uk/puppy-dog-names-by-breed.htm (Dog Names and Breeds Site Index)
+https://www.rover.com/blog/dog-names/ (Good link for city/location specific analysis)
+http://www.dogbreedplus.com/dog_names/dog_names_by_breed.htm (Good for breed analysis)
 
-Getting access to data
+* Getting access to data
 
-* We have to make a public records request to get access to prior years data 
-* Can mitigate if we don’t get it by using online websites for our data
+If we are unable to or are denied access to prior years data through a public request, then we can mitigate this problem by collecting our data from other datasets that don't need access approval, such scraping online websites or using public datasets.
 
-Access to clean data
+* Access to clean data
 
-* We need to make sure the data we choose is clean and has consistent formatting for breeds of dogs and names so we are able to group categories together.
-* Missing information might make analyzing data difficult depending on the quantity of it.
+To mitigate this, we will need to make sure the datasets that we use have all of the necessary fields that we need (breed, year, gender, etc.), the data values not missing and have some consistent formatting. Without this it will be very difficult to join our data and accurately perform our data analysis. However, if our data is not in the format that we need it to be, then we will take the necessary steps in tower to make it clean, and take into account how unclean data may affect our analysis and adapt it accordingly. 
