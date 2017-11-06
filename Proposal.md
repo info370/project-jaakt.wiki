@@ -51,7 +51,9 @@ The final product of our project will be a Shiny Application, or some interactiv
 * Beautiful Soup for scraping websites. Fairly easy to pick up if you have experience with Python.
 
 ### How will you conduct you analysis? Please include a detailed description of your intended modeling approach.
-We will conduct our analysis by analyzing years of dog name data, overall and for specific categories of dogs. We will produce top dog names for various years for dogs of different sizes, breeds, gender, etc. Analyzing the popularity of top dog names over the years to see which ones have remained popular for the longest time (with some measurement of timelessness which we will have to decide upon), will reveal to us which names are timeless. We will also conduct analysis to figure out what timeless names might have in common, which could potentially allow us to predict what modern names may become timeless. 
+We will be analyzing dog name data, in order to identify timeless dog names. Time and dog name are two of the main inputs for understanding timelessness. By modeling dog name frequencies across time, we can identify the most popular dog names certain time periods, and the names that have remained popular for the longest time. 
+
+Our analysis will also include other factors of a dog, such as its breed, size and gender. We will also create models that showcase the popular name trends for these factors, as well as the commonalities and differences between these factors. Our analysis aims to identify timeless dog names and the qualities that affect timelessness. Our end results should allow us to output timeless dog names suggestions, both overall and for specific categories of dogs. Our predictive model could also potentially allow us to calculate what modern names may become timeless in the future. 
 
 ### What major challenges do you anticipate?
 Getting data enough data to be year specific. By this I mean it will be hard to put a time on our data. Most of the websites have the ‘current’ standing and are vague on when the data was taken or published. Furthermore, the definition of timeless will be hard to determine. There may be other factors from just how frequent the name appears, but it will be hard to decide what is the most important. 
@@ -75,7 +77,8 @@ Getting data enough data to be year specific. By this I mean it will be hard to 
 * Use Shiny App to build an interactive website 
 
 ### Define the division of responsibility between group members.
-Akash: (I can do the webscraping and help out with the shiny app, I built one last year for my INFO 201 project so I have some experience {but low key forgot everything})
+
+Akush has experience with web scraping and working with Shiny App. So we can help lead the data collection process and building the final interface. Trevor, Ari, Kathryn and Jillian will focus on the data cleaning and data analysis using R. 
 
 ### Identify "Risks" to your project and how you plan to mitigate them. 
 
