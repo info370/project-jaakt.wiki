@@ -83,7 +83,7 @@ Getting enough data to be year specific may be difficult. By this I mean it will
 * Analyze dog name popularity trends across different categories
 * Define timelessness 
 * Build models 
-4. Build an interface to showcase our findings  (completed by Nov 11)
+4. Build an interface to showcase our findings  (completed by Dec 11)
 * Use Shiny App to build an interactive website 
 
 
