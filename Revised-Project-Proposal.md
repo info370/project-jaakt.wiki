@@ -110,10 +110,10 @@ The final product of our project will be an infographic and a Shiny app, or some
     + Combining numerous sources
 
 ### What new technical skills will need to learn in order to complete your project?
-If we build a Shiny Application, we will need to learn how to do that, as it will be most of ours first time working with it.
-We also need to learn what makes a good infographic and how to present our findings in a friendly way that can please the viewer rather than showing them just numbers
-We also might need to research new methods of analysis/modeling based on our specific project needs. Such as the best or most appropriate way to define and calculate popularity/timelessness.
-We will also need to learn how to use and work with Beautiful Soup for scraping websites.
+* If we build a Shiny Application, we will need to learn how to do that, as it will be most of ours first time working with it.
+* We also need to learn what makes a good infographic and how to present our findings in a friendly way that can please the viewer rather than showing them just numbers
+* We also might need to research new methods of analysis/modeling based on our specific project needs. Such as the best or most appropriate way to define and calculate popularity/timelessness.
+* We will also need to learn how to use and work with Beautiful Soup for scraping websites.
 
 ### How will you conduct you analysis? Please include a detailed description of your intended modeling approach.
 Once all required data is compiled and cleaned, we can perform analyses on the data by creating models. We can find trends in the data, which will help inform us on the design of our application. Finding trends can help answer questions about whether a specific factor is important to consider or not in our decision context. We can also highlight different studies done through meta-analysis and combine them to aid the decision process. 
