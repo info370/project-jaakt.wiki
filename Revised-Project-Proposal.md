@@ -58,28 +58,28 @@ Our main decision that we want to support is whether a person should get a dog o
 
 Example Factors that we will consider:
 
-About potential dog owner:
-* Age
-* Income
-  + Money they are willing or would like to spend on the dog
-* Has children
-* Allergies
-* Location 
-* Type of house
-  + This can matter for specific breeds 
-* Type of location (Ex: City, Suburbs, etc…)
-  + We can also ask if the person plans to move and provide an indication that our results are based on location
-* Previous ownership
-  + Own any dogs currently or in the past
-* Lifestyle
-  + Is the owner active? Or likes to stay home
-  + Work hours/schedule
+* About potential dog owner:
+  * Age
+  * Income
+    + Money they are willing or would like to spend on the dog
+  * Has children
+  * Allergies
+  * Location 
+  * Type of house
+    + This can matter for specific breeds 
+  * Type of location (Ex: City, Suburbs, etc…)
+    + We can also ask if the person plans to move and provide an indication that our results are based on location
+  * Previous ownership
+    + Own any dogs currently or in the past
+  * Lifestyle
+    + Is the owner active? Or likes to stay home
+    + Work hours/schedule
 
-About dog they want or could get:
-* Adopting vs. Buying
-* Breed
-  +  We may suggest a breed based on the information about them 
-* Age of dog
+* About dog they want or could get:
+  * Adopting vs. Buying
+  * Breed
+    +  We may suggest a breed based on the information about them 
+  * Age of dog
 
 
 # Section 2: Technical Description 
@@ -123,7 +123,8 @@ Finding data sources that showcase the benefits and costs of having a dog. Most 
 
 # Section 3: Logistics
 
-Project Plan:
+### Project Plan:
+
 1. Data Collection - Identify and gather data from data sources (completed by Nov 21)
 * Research different meta-analysis and other reports 
 * Scrape data from websites
@@ -152,14 +153,11 @@ Akush has experience with web scraping and working with Shiny App. He can help l
 
 1. Not having access to necessary data or not having enough necessary data. Any data we cannot find a dataset for could be scraped from websites.  
    * Finding the source of aggregated results is close to impossible for many cases so we need to make sure that when pulling from multiple sources we can actually combine them in a way that doesn’t misrepresent the original findings
-
 2. When recommending a compatible breed we need to make sure that we are transparent in why we chose that breed
    * It can be unfair if we blindly report our suggestions and a person uses that as their sole research for getting a breed
-
 3. Another risk is scraping websites that may not be reputable 
    * We can mitigate this by making sure that the websites we do use are credible 
      + A way we can check this is to see if they are an organization
-
 4. Data is unclean
    * To mitigate this, we will need to make sure the datasets that we use have some consistent formatting, and that unclean data (missing values, errors, etc.) are minimized
    * We will need to figure out a standardized schema and instances for our dataset, so that our data can be consolidated in a organized way and then accurately analyzed
