@@ -74,6 +74,8 @@ Example Factors that we will consider:
   * Lifestyle
     + Is the owner active? Or likes to stay home
     + Work hours/schedule
+  * Mental Health Status
+  * Disabilities
 
 * About dog they want or could get:
   * Adopting vs. Buying
