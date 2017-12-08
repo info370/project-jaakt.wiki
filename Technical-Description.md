@@ -18,9 +18,31 @@ We wrote a [python script](https://github.com/info370/project-jaakt/blob/master/
 
 200 out of 201 breeds were successfully scraped. The [Korean Jindo Dog](http://dogtime.com/dog-breeds/jindo) was missing the characteristic “Tendency To Bark Or Howl”. Therefore, we left out the Korean Jindo Dog from our analysis. And though "Life Span" could have been further "cleaned" by extracting out, for example, a minimum life span, a maximum life span, and an average, we decided to disregard this piece of the data for the purposes of our research and web app. The resulting CSV was clean, ready for further analysis in R and implementation into a Shiny app.
 
-In order to create a weighting system for dog ownership factors, we used research studies and meta analyses.
+In order to create a weighting system for dog ownership factors, we used research studies and meta analyses. We came up with 9 weights: emotional/mental health, physical health, allergies, is of old age, is a child, housing, living alone, living with others, and income.
 
-## Todo: describe studies used for weights
+These studies were: 
+
+[A meta-analysis by the Department of Psychology at Northern Arizona University](http://patastherapeutas.org/wp-content/uploads/2015/07/Depressa%CC%83oMetaAnalise.pdf) of five studies showed AAA (animal-assisted activities) and AAT (animal-assisted therapy) improved depression. They report a statistically significant and medium aggregate effect size.
+
+[A study conducted by two researchers from Miami University and Saint Louis University](https://www.apa.org/pubs/journals/releases/psp-101-6-1239.pdf) found that pet owners had greater self-esteem, greater levels of exercise and physical fitness, and tended to be less lonely than non-owners. In Table 2, they list the mean differences between pet owners and non-owners on well-being, as well as other factors, but we only considered those that fell under the categories of emotional/mental health and physical health.
+
+[A meta-analysis from Purdue University reviewed dog ownership and physical activity](https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1011&context=nursingpubs) across 17 studies between 1996 and 2010. Their results indicated that dog ownership was consistently associated with higher levels of physical activity than non-dog owners. They report a statistically significant and small to medium aggregate effect size. They calculated a point estimate for random effects meta-analysis to be a standardized mean difference between dog owners and non-dog owners of 0.26.
+
+[](https://www.nature.com/articles/s41598-017-16118-6) physical health and living situation
+
+[](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482437/) housing
+
+[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) on housing
+
+[](https://www.ncbi.nlm.nih.gov/pubmed/17700250/) old age
+
+[](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) children's lower risk of asthma
+
+[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) for allergies
+
+[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) for income
+
+## Todo: finish describing studies used for weights
 
 # Method
 0.5 point: Team justifies use of method for supporting the decision.
