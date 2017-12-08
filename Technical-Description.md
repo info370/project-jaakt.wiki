@@ -14,14 +14,13 @@ Our analysis and web app aim to help with making such a daunting decision easier
 
 The data used for our breed suggestion functionality was scraped from [DogTime](http://dogtime.com/dog-breeds), a website that has profile pages for many common dog breeds. Each breed profile has a list of 26 characteristics rated on a scale of 1 to 5, where 1 means that characteristic is not representative of that breed and 5 means that characteristic is very representative of that breed. These characteristics fell under five categories: adaptability, all-around friendliness, health grooming, trainability, and exercise needs.
 
-We wrote a python script with [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) that scrapes the profile page of every dog breed for their characteristics and ratings. The results are then saved to a CSV file. Our script also checks for breeds with missing information and prints to the console what was missing. 
+We wrote a [python script](https://github.com/info370/project-jaakt/blob/master/doganalysis/dogtime_data/dogtime-breed-scraper.py) with [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) that scrapes the profile page of every dog breed for their characteristics and ratings, as well as information on their life span. The results are then saved to a [CSV file](https://github.com/info370/project-jaakt/blob/master/doganalysis/dogtime_data/Breed_Information_DogTime.csv). Our script also checks for breeds with missing information and prints to the console what was missing. 
 
-200 out of 201 breeds were successfully scraped. The [Korean Jindo Dog](http://dogtime.com/dog-breeds/jindo) was missing the characteristic “Tendency To Bark Or Howl”. For the purposes of our research, we left out the Korean Jindo Dog from our analysis.
+200 out of 201 breeds were successfully scraped. The [Korean Jindo Dog](http://dogtime.com/dog-breeds/jindo) was missing the characteristic “Tendency To Bark Or Howl”. Therefore, we left out the Korean Jindo Dog from our analysis. And though "Life Span" could have been further "cleaned" by extracting out, for example, a minimum life span, a maximum life span, and an average, we decided to disregard this piece of the data for the purposes of our research and web app. The resulting CSV was clean, ready for further analysis in R and implementation into a Shiny app.
 
 In order to create a weighting system for dog ownership factors, we used research studies and meta analyses.
 
-## Todo: describe dataset and variables in greater detail
-## Todo: describe data cleaning process
+## Todo: describe studies used for weights
 
 # Method
 0.5 point: Team justifies use of method for supporting the decision.
