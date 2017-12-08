@@ -12,18 +12,13 @@ Our analysis and web app aim to help with making such a daunting decision easier
 1 point: Dataset and variables (predictive, outcome) are described.
 0.5 points: Data cleaning process is described.
 
-Our data was taken from many sources. Our breed data that is used for our suggestion functionality was scraped from DogTime, a website that has profile pages for many common dog breeds. We scraped information about the personality, preferences and characteristics of all the dog breeds on the site. Additionally, we used research studies and meta analyses in order to create an accurate weighting system for dog ownership factors. 
+The data used for our breed suggestion functionality was scraped from [DogTime](http://dogtime.com/dog-breeds), a website that has profile pages for many common dog breeds. Each breed profile has a list of 26 characteristics rated on a scale of 1 to 5, where 1 means that characteristic is not representative of that breed and 5 means that characteristic is very representative of that breed. These characteristics fell under five categories: adaptability, all-around friendliness, health grooming, trainability, and exercise needs.
 
-26 characteristics rated on a scale of 1-5
-200 breeds in total (there’s actually 201, but one of them missed a trait)
+We wrote a python script with [BeautifulSoup](https://www.crummy.com/software/BeautifulSoup/) that scrapes the profile page of every dog breed for their characteristics and ratings. The results are then saved to a CSV file. Our script also checks for breeds with missing information and prints to the console what was missing. 
 
-Last part of our script checked for any messy data. There was only one:
-Korean Jindo Dog missing 'Tendency To Bark Or Howl'
-Total breed count: 201
-Total messy breed count: 1
-Usable breed count: 200
+200 out of 201 breeds were successfully scraped. The [Korean Jindo Dog](http://dogtime.com/dog-breeds/jindo) was missing the characteristic “Tendency To Bark Or Howl”. For the purposes of our research, we left out the Korean Jindo Dog from our analysis.
 
-So we left out Korean Jindo Dog from our analysis and app (picture is Korean Jindo dog)
+In order to create a weighting system for dog ownership factors, we used research studies and meta analyses.
 
 ## Todo: describe dataset and variables in greater detail
 ## Todo: describe data cleaning process
