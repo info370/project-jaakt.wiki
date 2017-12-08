@@ -28,19 +28,19 @@ These studies were:
 
 [A meta-analysis from Purdue University reviewed dog ownership and physical activity](https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1011&context=nursingpubs) across 17 studies between 1996 and 2010. Their results indicated that dog ownership was consistently associated with higher levels of physical activity than non-dog owners. They report a statistically significant and small to medium aggregate effect size. They calculated a point estimate for random effects meta-analysis to be a standardized mean difference between dog owners and non-dog owners of 0.26.
 
-[](https://www.nature.com/articles/s41598-017-16118-6) physical health and living situation
+[physical health and living situation](https://www.nature.com/articles/s41598-017-16118-6) 
 
-[](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482437/) housing
+[on housing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482437/)
 
-[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) on housing
+[on housing](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract)
 
-[](https://www.ncbi.nlm.nih.gov/pubmed/17700250/) old age
+[old age](https://www.ncbi.nlm.nih.gov/pubmed/17700250/) 
 
-[](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) children's lower risk of asthma
+[children's lower risk of asthma](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) 
 
-[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) for allergies
+[on allergies](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) 
 
-[](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) for income
+[on income](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) 
 
 ## Todo: finish describing studies used for weights
 
