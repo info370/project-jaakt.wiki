@@ -54,6 +54,70 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 ## To Do: Talk about the specifics of finding weights (technical details)
 
+### Initial Approach
+1. Decided on Factors related to dog ownership
+1. Assigned Weights to factor based on domain knowledge and initial research
+
+**Factor(input): Weight**
+* 	Emotional/Mental Health: +1.5
+* 	Physical Health: +1.5
+* 	Allergies: -5
+* 	Age (old): + 2
+* 	Age (child): 0
+* 	Housing (house): 1
+* 	Prior Owner (yes): 1
+* 	Income (significantly below avg cost of dog): -5
+* 	Income (below avg cost of dog): -3
+* 	Income (significantly above avg cost of dog): +5
+* 	Income (above avg cost of dog): +3
+
+### Second Approach
+
+1. Through our research we consolidated a list of outcome effects from various meta-analysis
+
+2. Converted all outcome effect units to cohens d  (can assume SD is normal =1)
+* HR = OR --> cohens
+  + We assumed we can treat HR as an OR then converted it to a cohens	
+* OR → cohens 
+* T-value(df) → cohens 
+* OR → cohens
+
+3. Categorized each outcome effect (row in table) to a dog ownership factor (factors will then be related one or more of the questions we ask our users) 
+
+Benefits for old people and Benefits for children belong to the age factor, then we will ask user for their age 
+
+4. Decided on the the value coefficients for each factor
+
+Proportionate to our initial weighting approach (based in domain knowledge)
+* 	Allergies: 100
+* 	Health: 50
+* 	Income:  100
+* 	Age: 60
+* 	Housing: 30
+* 	Prior Ownership: 30
+
+5. Calculated the weights for each outcome effect (row in table)
+	
+	Weight = Outcome effect (OR) * SD (cohens d) * Value Coefficient
+
+6. Found a single weight for each factor
+* By averaging weights of all weights that belong to that factor
+
+**Factor(input): Weight**
+* 	Emotional/Mental Benefit: +17.35419784
+* 	Physical Health Benefit: +7.229100643
+* 	Allergies (yes): -5.81
+* 	Age (old): 15.816
+* 	Age (child): 3.486
+* 	Housing (house): 9.71
+* 	Family (alone): 5.34
+* 	Family (not alone): 3.845
+* 	Income (below avg cost of dog): -27.25
+
+### Final Approach (**Akash's method using distributions for SD)
+
+
+
 
 # Analysis
 4 point: Analysis is high quality and thorough.
