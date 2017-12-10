@@ -55,8 +55,10 @@ For our suggestion functionality that tells a user whether or not they should ge
 ## To Do: Talk about the specifics of finding weights (technical details)
 
 ### Initial Approach
-1. Decided on Factors related to dog ownership
-1. Assigned Weights to factor based on domain knowledge and initial research
+
+**1. Decided on Factors related to dog ownership**
+
+**1. Assigned Weights to factor based on domain knowledge and initial research**
 
 **Factor(input): Weight**
 * 	Emotional/Mental Health: +1.5
@@ -73,20 +75,20 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 ### Second Approach
 
-1. Through our research we consolidated a list of outcome effects from various meta-analysis
+**1. Through our research we consolidated a list of outcome effects from various meta-analysis**
 
-2. Converted all outcome effect units to cohens d  (can assume SD is normal =1)
+**2. Converted all outcome effect to a common unit (cohens d)**  
 * HR = OR --> cohens
   + We assumed we can treat HR as an OR then converted it to a cohens	
 * OR → cohens 
 * T-value(df) → cohens 
 * OR → cohens
 
-3. Categorized each outcome effect (row in table) to a dog ownership factor (factors will then be related one or more of the questions we ask our users) 
+**3. Categorized each outcome effect (row in table) to a dog ownership factor**
 
 Example) Dog ownership benefits for old people and dog ownership benefits for children would belong to the age factor.
 
-4. Decided on the the value coefficients for each factor
+**4. Decided on the the value coefficients for each factor**
 
 Proportionate to our initial weighting approach (based in domain knowledge)
 * 	Allergies: 100
@@ -96,13 +98,13 @@ Proportionate to our initial weighting approach (based in domain knowledge)
 * 	Housing: 30
 * 	Prior Ownership: 30
 
-5. Calculated the weights for each row (row in table)
+**5. Calculated the weights for each outcome effect** (row in table)
 	
 	Weight = Outcome effect * SD * Value Coefficient
 
 * assuming SD is normal (SD = 1)
 
-6. Calculated a single weight for each factor
+**6. Calculated a single weight for each factor**
 
 By averaging weights of rows that belong to that factor
 
