@@ -141,6 +141,8 @@ Our analysis was challenging because our data, on the benefits of dogs and facto
 
 Another limitation is that even though our decision context can be informed with data, it is very subjective. One person’s experience with a dog will differ depending on a multitude of personal factors that our analysis does not cover. We attempted to utilize the most important personal factors in deciding whether or not to get a dog, however, this will vary from person to person, with each one having a different individual weight. Our algorithms are simply a general recommendation.
 
+TODO: add limitation encompassing the analysis updates we made after presenting
+
 # Potential Future Work
 0.5 points: Potential future work is described.
 
