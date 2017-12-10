@@ -84,7 +84,7 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 3. Categorized each outcome effect (row in table) to a dog ownership factor (factors will then be related one or more of the questions we ask our users) 
 
-Benefits for old people and Benefits for children belong to the age factor, then we will ask user for their age 
+Example) Dog ownership benefits for old people and dog ownership benefits for children would belong to the age factor.
 
 4. Decided on the the value coefficients for each factor
 
@@ -96,12 +96,15 @@ Proportionate to our initial weighting approach (based in domain knowledge)
 * 	Housing: 30
 * 	Prior Ownership: 30
 
-5. Calculated the weights for each outcome effect (row in table)
+5. Calculated the weights for each row (row in table)
 	
-	Weight = Outcome effect (OR) * SD (cohens d) * Value Coefficient
+	Weight = Outcome effect * SD * Value Coefficient
 
-6. Found a single weight for each factor
-* By averaging weights of all weights that belong to that factor
+* assuming SD is normal (SD = 1)
+
+6. Calculated a single weight for each factor
+
+By averaging weights of rows that belong to that factor
 
 **Factor(input): Weight**
 * 	Emotional/Mental Benefit: +17.35419784
@@ -114,7 +117,7 @@ Proportionate to our initial weighting approach (based in domain knowledge)
 * 	Family (not alone): 3.845
 * 	Income (below avg cost of dog): -27.25
 
-### Final Approach (**Akash's method using distributions for SD)
+### To Do: Final Approach (**Akash's method using distributions for SD)
 
 
 
