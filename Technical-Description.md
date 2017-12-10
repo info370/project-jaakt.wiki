@@ -1,16 +1,10 @@
-1 point: Project is well-documented (comments in code, wiki).
-
-
 # Audience and Decision Context
-1 point: I understand who the target audience and decision context is for this artifact.
 
 Many people would love to get a dog someday, but it is an important and often life-changing decision. It requires considerations in lifestyle compatibility and financial responsibility. In order to inform people’s decision on getting a dog, our team conducted data analysis on dog benefits, factors of dog ownership, and dog breeds to develop a web-app that informs the user on whether they should get a dog and if so, what breeds are most and least compatible with them/their lifestyle. Our stakeholders are therefore potential dog owners, families of these owners or others affected by the dog's ownership, as well as dogs themselves. 
 
 Our analysis and web app aim to help with making such a daunting decision easier. People who are thinking of adopting a dog may be worried about whether they are ready to take on the responsibility of having a dog. Some may not even know how hard taking care of a dog may be. However, having a dog has its benefits too. Dogs can bring happiness, aid feelings of loneliness, and encourage regular exercise for their owners with daily walks. Potential dog owners need to weigh the benefits with the responsibilities that come with owning a dog. Additionally, the owner must be aware that different breeds of dogs required different types of living arrangements and lifestyles. 
 
 # Data/Variables
-1 point: Dataset and variables (predictive, outcome) are described.
-0.5 points: Data cleaning process is described.
 
 The data used for our breed suggestion functionality was scraped from [DogTime](http://dogtime.com/dog-breeds), a website that has profile pages for many common dog breeds. Each breed profile has a list of 26 characteristics rated on a scale of 1 to 5, where 1 means that characteristic is not representative of that breed and 5 means that characteristic is very representative of that breed. These characteristics fell under five categories: adaptability, all-around friendliness, health grooming, trainability, and exercise needs.
 
@@ -154,4 +148,4 @@ To improve dog breed suggestion, we would need to either find or collect additio
 
 Greater sampling and testing of our survey would also make our algorithms stronger, to adjust our weights to be more accurate. Conducting several pilot studies prior to a large scale one would allow us to narrow down problems with our algorithm and increase accuracy. Despite this, the goal of our application would be to suggest a dog breed and ownership decision based on factual and scientific reasons. Personal preference would ideally play a role in a person selecting a dog breed, but the point of our application should be to suggest one that fits best with their lifestyle rather than one that they personally find most attractive, to make sure that the dog will be properly cared for. Preference should play a role in the algorithm in the future, but perhaps should be weighted less than other more important factors (unless research proves that a dog will be cared for better if its breed is more greatly preferred by their owner). 
 
-A distribution of results could also be generated, based on data supporting the variety of dog ownership experiences for the same answers to our survey to gauge the effectiveness of it, in order to identify any potential issues for us to improve on in our recommendations.
+A more detailed distribution of results could also be generated, based on data supporting the variety of dog ownership experiences for the same answers to our survey to gauge the effectiveness of it, in order to identify any potential issues for us to improve on in our recommendations.
