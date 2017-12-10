@@ -48,9 +48,22 @@ These studies were:
 0.5 point: Team justifies use of method for supporting the decision.
 Extra credit (up to 1 point): Team used a method not taught in class to improve their analysis and justified their choice to use this method
 
+For our breed selection functionality, we used R script that was embedded into a shiny app to show the top three and bottom three suggested dog breeds in real time for users. What this means is that the list starts as the dogs that are easiest and hardest to take care of before being filtered by user input. Each question that a user answered filtered the dog data and sorted it by the traits stored in our dog data tables. These were measured on a scale of 1-5 and contained traits such as how well they withstand extreme weather and how easily trained they are. 
+
+For our suggestion functionality that tells a user whether or not they should get a dog, we created a weighting system based on the idea of creating a centralized unit to show the benefits and detriments of owning a dog. This was necessary, as there was no direct way to compare the benefits of adopting a dog within a certain age range and emotional support. To accomplish this, we had to look to outside resources in order to find a way to compare so many different units together. Initially, we thought that the t/z values of the meta analyses we used would suffice, but these statistical measurements meant nothing without units.
+
+## To Do: Talk about the specifics of finding weights (technical details)
+
 
 # Analysis
 4 point: Analysis is high quality and thorough.
+
+Our algorithm successfully was able to recommend getting a dog based on a centralized score and also dynamically recommend dog breeds in real time. However, we are not certain of the accuracy of this function. For example, the Chow-Chow is almost always one of the bottom three suggested dogs in our output display. This may be caused by the fact that they are hard to take care of, but also alienates someone who would inherently have a preference for a Chow-Chow.
+
+In terms of the most valuable weights, we found that allergies and income were two of the strongest predictors of if someone should get a dog.
+
+## To Do: Add more technical details and analysis
+
 
 # Assumptions & Limitations
 0.5 point: Assumptions and limitations clearly discussed.
