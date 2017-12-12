@@ -38,9 +38,9 @@ Extra credit (up to 1 point): Team used a method not taught in class to improve 
 
 For our breed selection functionality, we used R script that was embedded into a shiny app to show the top three and bottom three suggested dog breeds in real time for users. What this means is that the list starts as the dogs that are easiest and hardest to take care of before being filtered by user input. Each question that a user answered filtered the dog data and sorted it by the traits stored in our dog data tables. These were measured on a scale of 1-5 and contained traits such as how well they withstand extreme weather and how easily trained they are. 
 
-For our suggestion functionality that tells a user whether or not they should get a dog, we created a weighting system based on the idea of creating a centralized unit to show the benefits and detriments of owning a dog. This was necessary, as there was no direct way to compare the benefits of adopting a dog within a certain age range and emotional support. To accomplish this, we had to look to outside resources in order to find a way to compare so many different units together. Initially, we thought that the t/z values of the meta analyses we used would suffice, but these statistical measurements meant nothing without units.
+For our suggestion functionality that tells a user whether or not they should get a dog, we created a weighting system based on the idea of creating a centralized unit to show the benefits and detriments of owning a dog. This was necessary, as there was no direct way to compare the benefits of adopting a dog within a certain age range and emotional support. To accomplish this, we had to look to outside resources in order to find a way to compare so many different units together. Initially, we thought that the t/z values of the meta-analyses we used would suffice, but these statistical measurements meant nothing without units.
 
-## To Do: Talk about the specifics of finding weights (technical details)
+## Specifics of finding weights
 
 ### Initial Approach
 
@@ -131,6 +131,8 @@ Our algorithm successfully was able to recommend getting a dog based on a centra
 
 In terms of the most valuable weights, we found that allergies and income were two of the strongest predictors of if someone should get a dog.
 
+For our brand selection, we used vectorized functions to help our calculations. First, we took the data that we web scraped and created a matrix that had each breed as a row, and the columns represented the scores for each category. This resulted in a matrix with size (200x26). Then we converted the user's score into a column vector that would dynamically change along with the inputs. This was a (26x1) sized vector with the weights added to them. With both the breed matrix and weight vector we multiplied them to create a breed score vector. The (200x26) times (26x1) produces a (200x1) vector that represents the score for each breed. We then get the top three and bottom three scores and display it to the users. Using matrix multiplication instead of a loop gives us a faster calculation which allows us to present breeds reactively. 
+
 ## To Do: Add more technical details and analysis
 
 
@@ -146,9 +148,9 @@ Statistical domain knowledge was also another limitation of ours. Our original w
 # Potential Future Work
 0.5 points: Potential future work is described.
 
-If more research is conducted, perhaps on what dog breeds different personality types are most compatible with, or other data is available for us to closer encompass all factors of dog ownership, we would be able to provide more accurate/personalized results. Meta analysis comparing the difference between dog owners and non dog owners in relation to certain traits or living conditions are necessary in order to justify the weights we use in our algorithms.
+If more research is conducted, perhaps on what dog breeds different personality types are most compatible with, or other data is available for us to closer encompass all factors of dog ownership, we would be able to provide more accurate/personalized results. The meta-analysis comparing the difference between dog owners and non-dog owners in relation to certain traits or living conditions are necessary in order to justify the weights we use in our algorithms.
 
-To improve our recommendation algorithm, we would need further research on the benefits or detriments of owning a dog. We believed that while we selected some of the most important features like age, allergies and living condition, there are numerous other factors that have high influence on an individual's life when owning a dog, these just need to also be identified and statistically analyzed for our algorithm to be more accurate. As long as there is a statistically significant difference between dog owners and non-dog owners in relation to a single factor, that factor can be integrated into our algorithm. However, we would only aim to use factors that would have high weights in deciding whether or not to own a dog.
+To improve our recommendation algorithm, we would need further research on the benefits or detriments of owning a dog. We believed that while we selected some of the most important features like age, allergies and living condition, there are numerous other factors that have a high influence on an individual's life when owning a dog, these just need to also be identified and statistically analyzed for our algorithm to be more accurate. As long as there is a statistically significant difference between dog owners and non-dog owners in relation to a single factor, that factor can be integrated into our algorithm. However, we would only aim to use factors that would have high weights in deciding whether or not to own a dog.
 
 To improve dog breed suggestion, we would need to either find or collect additional data on all the dog breeds analyzed in our project. By discovering additional personality and behavior trends in different breeds we can incorporate more questions into our survey module in the web application so breed recommendations are more accurate. 
 
