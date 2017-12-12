@@ -22,21 +22,15 @@ These studies were:
 
 [A meta-analysis from Purdue University reviewed dog ownership and physical activity](https://docs.lib.purdue.edu/cgi/viewcontent.cgi?article=1011&context=nursingpubs) across 17 studies between 1996 and 2010. Their results indicated that dog ownership was consistently associated with higher levels of physical activity than non-dog owners. They report a statistically significant and small to medium aggregate effect size. They calculated a point estimate for random effects meta-analysis to be a standardized mean difference between dog owners and non-dog owners of 0.26.
 
-[physical health and living situation](https://www.nature.com/articles/s41598-017-16118-6) 
+Dogs may be beneficial in reducing cardiovascular risk by providing a non-human form of social support and increasing physical activity. There has been a [study](https://www.nature.com/articles/s41598-017-16118-6) that aimed to investigate the association of dog ownership with incident cardiovascular disease (CVD) and death in a register-based prospective nation-wide cohort (n = 3,432,153) with up to 12 years of follow-up. Self-reported health and lifestyle habits were available for 34,202 participants in the Swedish Twin Register. 
 
-[on housing](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482437/)
+A study [exploring the differences between pet and non-pet owners](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5482437/). We briefly review the research evidence, including the hypothesized mechanisms through which pet ownership may influence health outcomes. This study examines how pet and non-pet owners differ across a variety of socio-demographic and health measures, which has implications for the proper interpretation of a large number of correlational studies that attempt to draw causal attributions. 
 
-[on housing](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract)
+[Meta-analysis](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) of determinants for pet ownership in 12 European birth cohorts on asthma and allergies. The objective of this study was to describe determinants of cat and dog ownership in European families with and without allergies. We used this study for both allergies and housing.
 
-[old age](https://www.ncbi.nlm.nih.gov/pubmed/17700250/) 
+[Study](https://www.ncbi.nlm.nih.gov/pubmed/17700250/) about pet ownership and blood pressure in old age. It has been proposed that pet ownership improves cardiovascular health. This study examines the relation of pet ownership with systolic and diastolic blood pressure, pulse pressure, mean arterial pressure, and hypertension in a large sample of older men and women.
 
-[children's lower risk of asthma](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) 
-
-[on allergies](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) 
-
-[on income](http://onlinelibrary.wiley.com/wol1/doi/10.1111/j.1398-9995.2008.01790.x/abstract) 
-
-## Todo: finish describing studies used for weights
+[Study](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) exploring early exposure to dogs and farm animals and the risk of childhood asthma. The association between early exposure to animals and childhood asthma is not clear, and previous studies have yielded contradictory results.  In this study, the data support the hypothesis that exposure to dogs and farm animals during the first year of life reduces the risk of asthma in children at age 6 years.
 
 # Method
 0.5 point: Team justifies use of method for supporting the decision.
@@ -69,20 +63,20 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 ### Second Approach
 
-**1. Through our research we consolidated a list of outcome effects from various meta-analysis**
+**1. Through our research, we consolidated a list of outcome effects from various meta-analysis**
 
-**2. Converted all outcome effect to a common unit (cohens d)**  
-* HR = OR --> cohens
+**2. Converted all outcome effect to a common unit (Cohen's d)**  
+* HR = OR → Cohens
   + We assumed we can treat HR as an OR then converted it to a cohens	
-* OR → cohens 
-* T-value(df) → cohens 
-* OR → cohens
+* OR → Cohens 
+* T-value(df) → Cohens 
+* OR → Cohens
 
 **3. Categorized each outcome effect (row in table) to a dog ownership factor**
 
-Example) Dog ownership benefits for old people and dog ownership benefits for children would belong to the age factor.
+For example, Dog ownership benefits for old people and dog ownership benefits for children would belong to the age factor.
 
-**4. Decided on the the value coefficients for each factor**
+**4. Decided on the value coefficients for each factor**
 
 Proportionate to our initial weighting approach (based in domain knowledge)
 * 	Allergies: 100
@@ -113,10 +107,22 @@ By averaging weights of rows that belong to that factor
 * 	Family (not alone): 3.845
 * 	Income (below avg cost of dog): -27.25
 
-### To Do: Final Approach (**Akash's method using distributions for SD)
+### Final Approach
+As talked about in our assumptions and limitations, we later realized that using 1 for the standard deviation was incorrect. To fix this we went back to the studies and took the upper and lower bounds of the 95% confidence intervals. We used the same method to convert these ranges to Cohen's d and added them to our weights. We used these values in our updated score that is presented to the user. Now we have the score with a lower and upper range. We believe that this gives a more accurate score. 
 
+Here are our final weights:
 
-
+Lower | Mean | Upper
+--- | --- | ---
+12.28714777|	17.35419784|	22.28094891
+6.928548586|	8.432225643|	9.846107687
+-3.41|	-5.81|	-8.32
+7.38	|15.816|	23.598
+0.33	|3.486|	6.162
+8.792	|9.71|	10.542
+7.255	|8.548333333|	9.876666667
+2.7525|	3.845|	4.825
+19.66|	27.25|	33.97
 
 # Analysis
 4 point: Analysis is high quality and thorough.
@@ -131,11 +137,11 @@ In terms of the most valuable weights, we found that allergies and income were t
 # Assumptions & Limitations
 0.5 point: Assumptions and limitations clearly discussed.
 
-Our analysis was challenging because our data, on the benefits of dogs and factors affecting dog ownership, is inherently qualitative. Much of our data was aggregated data and factoids, so it was challenging to try to encompass all the factors and properly weigh them. We assigned weights based on research studies or other sources that used data to justify the statistical difference between dog owners and non-dog owners. This information was limited, especially when we were comparing certain factors such as how your income influences whether or not to get a dog. For these, we based our weights on other sources, although they were not supported by research, but were rather estimates made by professionals. Other factors in comparing dog ownership didn't have any data to justify a weight value. 
+Our analysis was challenging because of our data, on the benefits of dogs and factors affecting dog ownership, is inherently qualitative. Much of our data was aggregated data and factoids, so it was challenging to try to encompass all the factors and properly weigh them. We assigned weights based on research studies or other sources that used data to justify the statistical difference between dog owners and non-dog owners. This information was limited, especially when we were comparing certain factors such as how your income influences whether or not to get a dog. For these, we based our weights on other sources, although they were not supported by research, but were rather estimates made by professionals. Other factors in comparing dog ownership didn't have any data to justify a weight value. 
 
 Another limitation is that even though our decision context can be informed with data, it is very subjective. One person’s experience with a dog will differ depending on a multitude of personal factors that our analysis does not cover. We attempted to utilize the most important personal factors in deciding whether or not to get a dog, however, this will vary from person to person, with each one having a different individual weight. Our algorithms are simply a general recommendation.
 
-TODO: add limitation encompassing the analysis updates we made after presenting
+Statistical domain knowledge was also another limitation of ours. Our original weights were defined by using the product of cohen's d and a weight. We believed that this product would be a good weight because it combined both our intuition and the meta-analyses. However, after some guidance the flaw in this became apparent. Effectively our final weight was "effect size per utility unit", this is something that is not intuitive and doesn't make much sense to compare. Sadly, we did not have enough knowledge of statistics to improve our study. Instead, we added distributions to our weights and added that in our report. This allows the user to see a range of scores rather than one fixed number, giving us a better range. We assumed that these ranges could be averaged, so we took the average of the confidence intervals lower and upper bounds for each category.   
 
 # Potential Future Work
 0.5 points: Potential future work is described.
