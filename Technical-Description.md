@@ -112,17 +112,17 @@ As talked about in our assumptions and limitations, we later realized that using
 
 Here are our final weights:
 
-Lower | Mean | Upper
---- | --- | ---
-12.28714777|	17.35419784|	22.28094891
-6.928548586|	8.432225643|	9.846107687
--3.41|	-5.81|	-8.32
-7.38	|15.816|	23.598
-0.33	|3.486|	6.162
-8.792	|9.71|	10.542
-7.255	|8.548333333|	9.876666667
-2.7525|	3.845|	4.825
-19.66|	27.25|	33.97
+Factor | Lower | Mean | Upper
+--- | --- | --- | ---
+Emotional/Mental Benefit|	12.28714777|	17.35419784|	22.28094891
+Physical Health Benefit|	6.928548586|	8.432225643|	9.846107687
+Allergies|	-3.41|	-5.81|	-8.32
+Age (old)|	7.38	|15.816|	23.598
+Age (child)|	0.33	|3.486|	6.162
+Housing (house)|	8.792	|9.71|	10.542
+Family (alone)|	7.255	|8.548333333|	9.876666667
+Family (not alone)|	2.7525|	3.845|	4.825
+Income (below avg cost of dog)|	19.66|	27.25|	33.97
 
 # Analysis
 4 point: Analysis is high quality and thorough.
