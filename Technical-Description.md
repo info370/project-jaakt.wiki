@@ -154,9 +154,9 @@ Our algorithm successfully was able to recommend getting a dog based on a centra
 
 In terms of the most valuable weights, we found that income, age and desire for mental/emotional health benefits were two of the strongest predictors of if someone should get a dog. 
 
-## Final Artifact 
+### Final Artifact 
 
-For our final artifact, we built an interactive Dog Recommender application using Shiny, that utilizes and demonstrates the findings of our project.
+For our final artifact, we built an interactive Dog Recommender application using Shiny, that utilizes and demonstrates the findings of our analysis.
 
 How it works:
 1. User answers a series of questions about themselves and their current living situation and preferences
