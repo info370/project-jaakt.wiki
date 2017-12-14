@@ -12,7 +12,7 @@ We wrote a [python script](https://github.com/info370/project-jaakt/blob/master/
 
 200 out of 201 breeds were successfully scraped. The [Korean Jindo Dog](http://dogtime.com/dog-breeds/jindo) was missing the characteristic “Tendency To Bark Or Howl”. Therefore, we left out the Korean Jindo Dog from our analysis. And though "Life Span" could have been further "cleaned" by extracting out, for example, a minimum life span, a maximum life span, and an average, we decided to disregard this piece of the data for the purposes of our research and web app. The resulting CSV was clean, ready for further analysis in R and implementation into a Shiny app.
 
-In order to create a weighting system for dog ownership factors, we used research studies and meta analyses. We came up with 9 weights: emotional/mental health, physical health, allergies, is of old age, is a child, housing, living alone, living with others, and income.
+In order to create a weighting system for dog ownership factors, we used research studies and meta analyses. We came up with 9 weights: emotional/mental health, physical health, allergies, is of old age, is a child, housing, living alone, living with others, and income. These predictive variables will be used for the "Should you get a dog?" outcome, which will be represented as a numeric score. 
 
 These studies were: 
 
@@ -160,6 +160,7 @@ For our final artifact, we built an interactive Dog Recommender application usin
 
 How it works:
 1. User answers a series of questions about themselves and their current living situation and preferences
+* Each question is related to one or more of the dog ownership and/or breed compatibility factors
 2. Their information is then inputted into our functions
 3. Then the App recommends if the user should get a dog (based on their Recommendation Score)
 * Zero-based threshold (positive = yes, negative = no)
