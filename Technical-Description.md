@@ -38,6 +38,8 @@ For our breed selection functionality, we used R script that was embedded into a
 
 For our suggestion functionality that tells a user whether or not they should get a dog, we created a weighting system based on the idea of creating a centralized unit to show the benefits and detriments of owning a dog. This was necessary, as there was no direct way to compare the benefits of adopting a dog within a certain age range and emotional support. To accomplish this, we had to look to outside resources in order to find a way to compare so many different units together. Initially, we thought that the t/z values of the meta-analyses we used would suffice, but these statistical measurements meant nothing without units.
 
+Both R scripts can be found in this GitHub Repo - file path: project-jaakt/app/assets/scripts/
+
 ## Method Choice Reasoning 
 
 In order to answer the question, “Should You Get a Dog?” - we decided to generate an overall recommendation score and breed compatibility scores for a single user. 
@@ -75,7 +77,7 @@ Then each of those weighted factors are added to together to produce the score.
 * 	Income (significantly above avg cost of dog): +5
 * 	Income (above avg cost of dog): +3
 
-### Second Approach
+### Second Approach (Meta-meta Analysis)
 
 **1. Through our research, we consolidated a list of outcome effects from various meta-analysis**
 
@@ -121,7 +123,7 @@ By averaging weights of rows that belong to that factor
 * 	Family (not alone): 3.845
 * 	Income (below avg cost of dog): -27.25
 
-For more details see Weights file in JAAKT's Google Team Drive
+For more details see 'WEIGHTS' file in JAAKT's Google Team Drive
 
 ### Final Approach
 As talked about in our assumptions and limitations, we later realized that using 1 for the standard deviation was incorrect. To fix this we went back to the studies and took the upper and lower bounds of the 95% confidence intervals. We used the same method to convert these ranges to Cohen's d and added them to our weights. We used these values in our updated score that is presented to the user. Now we have the score with a lower and upper range. We believe that producing the score as a distribution was a more accurate and realistic representation then having the score be a single value. 
@@ -140,16 +142,31 @@ Family (alone)|	7.255	|8.548333333|	9.876666667
 Family (not alone)|	2.7525|	3.845|	4.825
 Income (below avg cost of dog)|	19.66|	27.25|	33.97
 
-# Analysis
+## Breed Compatibility Scores
+
+For our breed selection, we used vectorized functions to help our calculations. First, we took the data that we web scraped and created a matrix that had each breed as a row, and the columns represented the scores for each category. This resulted in a matrix with size (200x26). Then we converted the user's score into a column vector that would dynamically change along with the inputs. This was a (26x1) sized vector with the weights added to them. With both the breed matrix and weight vector we multiplied them to create a breed score vector. The (200x26) times (26x1) produces a (200x1) vector that represents the score for each breed. We then get the top three and bottom three scores and display it to the users. Using matrix multiplication instead of a loop gives us a faster calculation which allows us to present breeds reactively. 
+
+For more details see 'Breed Weight Matrix' file in JAAKT's Google Team Drive
+
+# Analysis/Results
 
 Our algorithm successfully was able to recommend getting a dog based on a centralized score and also dynamically recommend dog breeds in real time. However, we are not certain of the accuracy of this function. For example, the Chow-Chow is almost always one of the bottom three suggested dogs in our output display. This may be caused by the fact that they are hard to take care of, but also alienates someone who would inherently have a preference for a Chow-Chow.
 
-In terms of the most valuable weights, we found that allergies and income were two of the strongest predictors of if someone should get a dog.
+In terms of the most valuable weights, we found that income, age and desire for mental/emotional health benefits were two of the strongest predictors of if someone should get a dog. 
 
-For our brand selection, we used vectorized functions to help our calculations. First, we took the data that we web scraped and created a matrix that had each breed as a row, and the columns represented the scores for each category. This resulted in a matrix with size (200x26). Then we converted the user's score into a column vector that would dynamically change along with the inputs. This was a (26x1) sized vector with the weights added to them. With both the breed matrix and weight vector we multiplied them to create a breed score vector. The (200x26) times (26x1) produces a (200x1) vector that represents the score for each breed. We then get the top three and bottom three scores and display it to the users. Using matrix multiplication instead of a loop gives us a faster calculation which allows us to present breeds reactively. 
+## Final Artifact 
 
-## To Do: Add more technical details and analysis
+For our final artifact, we built an interactive Dog Recommender application using Shiny, that utilizes and demonstrates the findings of our project.
 
+How it works:
+1. User answers a series of questions about themselves and their current living situation and preferences
+2. Their information is then inputted into our functions
+3. Then the App recommends if the user should get a dog (based on their Recommendation Score)
+* Zero-based threshold (positive = yes, negative = no)
+4. App also recommends the top and bottom three dog breeds for the user (based on the Breed Compatibility Score)
+5. With this gained insight, the user can better decide whether or not dog ownership is right for them
+
+Web App is published to: https://asrinagesh.shinyapps.io/should_you_get_a_dog/
 
 # Assumptions & Limitations
 
