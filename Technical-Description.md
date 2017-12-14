@@ -46,7 +46,7 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 **1. Decided on Factors related to dog ownership**
 
-**1. Assigned Weights to factor based on domain knowledge and initial research**
+**2. Assigned Weights to factor based on domain knowledge and initial research**
 
 **Factor(input): Weight**
 * 	Emotional/Mental Health: +1.5
@@ -88,9 +88,9 @@ Proportionate to our initial weighting approach (based in domain knowledge)
 
 **5. Calculated the weights for each outcome effect** (row in table)
 	
-	Weight = Outcome effect * SD * Value Coefficient
+Weight = Outcome effect * SD * Value Coefficient
 
-* assuming SD is normal (SD = 1)
+Assumed SD was normal (SD = 1)
 
 **6. Calculated a single weight for each factor**
 
@@ -146,7 +146,6 @@ Another limitation is that even though our decision context can be informed with
 Statistical domain knowledge was also another limitation of ours. Our original weights were defined by using the product of cohen's d and a weight. We believed that this product would be a good weight because it combined both our intuition and the meta-analyses. However, after some guidance the flaw in this became apparent. Effectively our final weight was "effect size per utility unit", this is something that is not intuitive and doesn't make much sense to compare. Sadly, we did not have enough knowledge of statistics to improve our study. Instead, we added distributions to our weights and added that in our report. This allows the user to see a range of scores rather than one fixed number, giving us a better range. We assumed that these ranges could be averaged, so we took the average of the confidence intervals lower and upper bounds for each category.   
 
 # Potential Future Work
-0.5 points: Potential future work is described.
 
 If more research is conducted, perhaps on what dog breeds different personality types are most compatible with, or other data is available for us to closer encompass all factors of dog ownership, we would be able to provide more accurate/personalized results. The meta-analysis comparing the difference between dog owners and non-dog owners in relation to certain traits or living conditions are necessary in order to justify the weights we use in our algorithms.
 
