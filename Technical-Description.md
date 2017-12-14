@@ -2,7 +2,7 @@
 
 Many people would love to get a dog someday, but it is an important and often life-changing decision. It requires considerations in lifestyle compatibility and financial responsibility. In order to inform people’s decision on getting a dog, our team conducted data analysis on dog benefits, factors of dog ownership, and dog breeds to develop a web-app that informs the user on whether they should get a dog and if so, what breeds are most and least compatible with them/their lifestyle. Our stakeholders are therefore potential dog owners, families of these owners or others affected by the dog's ownership, as well as dogs themselves. 
 
-Our analysis and web app aim to help with making such a daunting decision easier. People who are thinking of adopting a dog may be worried about whether they are ready to take on the responsibility of having a dog. Some may not even know how hard taking care of a dog may be. However, having a dog has its benefits too. Dogs can bring happiness, aid feelings of loneliness, and encourage regular exercise for their owners with daily walks. Potential dog owners need to weigh the benefits with the responsibilities that come with owning a dog. Additionally, the owner must be aware that different breeds of dogs required different types of living arrangements and lifestyles. 
+Our analysis and web app aim to help with making such a daunting decision easier. People who are thinking of adopting a dog may be worried about whether they are ready to take on the responsibility of having a dog. Some may not even know how hard taking care of a dog may be. However, having a dog has its benefits too. Dogs can bring happiness and companionship, aid feelings of loneliness, encourage regular exercise for their owners with daily walks, and many other physical and health benefits. Potential dog owners need to weigh the benefits with the responsibilities that come with owning a dog. Additionally, the owner must be aware that different breeds of dogs required different types of living arrangements and lifestyles. 
 
 # Data/Variables
 
@@ -33,14 +33,28 @@ A study [exploring the differences between pet and non-pet owners](https://www.n
 [Study](https://jamanetwork.com/journals/jamapediatrics/fullarticle/2467334?resultClick=3) exploring early exposure to dogs and farm animals and the risk of childhood asthma. The association between early exposure to animals and childhood asthma is not clear, and previous studies have yielded contradictory results.  In this study, the data support the hypothesis that exposure to dogs and farm animals during the first year of life reduces the risk of asthma in children at age 6 years.
 
 # Method
-0.5 point: Team justifies use of method for supporting the decision.
-Extra credit (up to 1 point): Team used a method not taught in class to improve their analysis and justified their choice to use this method
 
-For our breed selection functionality, we used R script that was embedded into a shiny app to show the top three and bottom three suggested dog breeds in real time for users. What this means is that the list starts as the dogs that are easiest and hardest to take care of before being filtered by user input. Each question that a user answered filtered the dog data and sorted it by the traits stored in our dog data tables. These were measured on a scale of 1-5 and contained traits such as how well they withstand extreme weather and how easily trained they are. 
+For our breed selection functionality, we used R script that was embedded into a Shiny app to show the top three and bottom three suggested dog breeds in real time for users. What this means is that the list starts as the dogs that are easiest and hardest to take care of before being filtered by user input. Each question that a user answered filtered the dog data and sorted it by the traits stored in our dog data tables. These were measured on a scale of 1-5 and contained traits such as how well they withstand extreme weather and how easily trained they are. 
 
 For our suggestion functionality that tells a user whether or not they should get a dog, we created a weighting system based on the idea of creating a centralized unit to show the benefits and detriments of owning a dog. This was necessary, as there was no direct way to compare the benefits of adopting a dog within a certain age range and emotional support. To accomplish this, we had to look to outside resources in order to find a way to compare so many different units together. Initially, we thought that the t/z values of the meta-analyses we used would suffice, but these statistical measurements meant nothing without units.
 
-## Specifics of finding weights
+## Method Choice Reasoning 
+
+In order to answer the question, “Should You Get a Dog?” - we decided to generate an overall recommendation score and breed compatibility scores for a single user. 
+
+The decision to get a dog includes many factors and will vary from person to person, and dog to dog, because of this subjectivity, we decided that a functional form would be the most appropriate modeling option. We felt that other approaches would not be able to adequately or realistically represent our decision context. We had considered using decision theory, but since every dog ownership experience will be different, it would be difficult and rather inaccurate to try to assign probabilities to certain outcomes. We also considered using a decision tree, however there isn’t necessarily an exact criteria/path that leads to dog ownership, so that option wouldn't make sense either. In utilizing a weighted sum function, we are able to included the many factors that go into dog ownership, and be able to combine, relate and weight them in a way that reflects the reality of the decision context. We could also customize the results, as the factors included in the function could be modified based on user inputs.
+
+Our intent was to create a function that could take in information about a specific user, evaluate the potential dog ownership benefits/costs and compatibility factors of their inputs, and then output a recommendation score of whether or not that user should get a dog. In addition to this main “Should You Get a Dog?” Recommendation Score, we also felt that showing which dog breeds are most and least compatible with the user would also be useful in informing a user’s decision. As the decision context is more than just a yes or no question of whether or not a person should get a dog. Their suitability for dog ownership also depends heavily on the breed of dog. For this portion of our artifact we also used a function to calculate and rank the breed compatibility scores. 
+
+General basis of the score functions:
+
+Score = Factor1 * weight1 + Factor2 * weight2 + .... + FactorN * weightN
+
+There are multiple factors that go into dog ownership or breed compatibility.
+Those factors are multiplied by a given weight, that signify the importance of that factor.
+Then each of those weighted factors are added to together to produce the score. 
+
+## Process of Generating Weights
 
 ### Initial Approach
 
@@ -74,7 +88,7 @@ For our suggestion functionality that tells a user whether or not they should ge
 
 **3. Categorized each outcome effect (row in table) to a dog ownership factor**
 
-For example, Dog ownership benefits for old people and dog ownership benefits for children would belong to the age factor.
+For example, dog ownership benefits for old people and dog ownership benefits for children would belong to the Age Factor.
 
 **4. Decided on the value coefficients for each factor**
 
@@ -107,8 +121,10 @@ By averaging weights of rows that belong to that factor
 * 	Family (not alone): 3.845
 * 	Income (below avg cost of dog): -27.25
 
+For more details see Weights file in JAAKT's Google Team Drive
+
 ### Final Approach
-As talked about in our assumptions and limitations, we later realized that using 1 for the standard deviation was incorrect. To fix this we went back to the studies and took the upper and lower bounds of the 95% confidence intervals. We used the same method to convert these ranges to Cohen's d and added them to our weights. We used these values in our updated score that is presented to the user. Now we have the score with a lower and upper range. We believe that this gives a more accurate score. 
+As talked about in our assumptions and limitations, we later realized that using 1 for the standard deviation was incorrect. To fix this we went back to the studies and took the upper and lower bounds of the 95% confidence intervals. We used the same method to convert these ranges to Cohen's d and added them to our weights. We used these values in our updated score that is presented to the user. Now we have the score with a lower and upper range. We believe that producing the score as a distribution was a more accurate and realistic representation then having the score be a single value. 
 
 Here are our final weights:
 
@@ -125,7 +141,6 @@ Family (not alone)|	2.7525|	3.845|	4.825
 Income (below avg cost of dog)|	19.66|	27.25|	33.97
 
 # Analysis
-4 point: Analysis is high quality and thorough.
 
 Our algorithm successfully was able to recommend getting a dog based on a centralized score and also dynamically recommend dog breeds in real time. However, we are not certain of the accuracy of this function. For example, the Chow-Chow is almost always one of the bottom three suggested dogs in our output display. This may be caused by the fact that they are hard to take care of, but also alienates someone who would inherently have a preference for a Chow-Chow.
 
@@ -137,7 +152,6 @@ For our brand selection, we used vectorized functions to help our calculations. 
 
 
 # Assumptions & Limitations
-0.5 point: Assumptions and limitations clearly discussed.
 
 Our analysis was challenging because of our data, on the benefits of dogs and factors affecting dog ownership, is inherently qualitative. Much of our data was aggregated data and factoids, so it was challenging to try to encompass all the factors and properly weigh them. We assigned weights based on research studies or other sources that used data to justify the statistical difference between dog owners and non-dog owners. This information was limited, especially when we were comparing certain factors such as how your income influences whether or not to get a dog. For these, we based our weights on other sources, although they were not supported by research, but were rather estimates made by professionals. Other factors in comparing dog ownership didn't have any data to justify a weight value. 
 
